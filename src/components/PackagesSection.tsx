@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { ArrowUpRight, Clock, Sparkles } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 
 const PACKAGE_KEYS = ["imperial", "pharaohs", "redsea"] as const;
 
@@ -90,13 +91,13 @@ export default async function PackagesSection() {
                       </span>
                     </div>
 
-                    <a
-                      href="#contact"
+                    <Link
+                      href="/about/contact-us"
                       className="inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-2 text-xs font-semibold text-cream transition-colors hover:bg-brand-500"
                     >
                       <span>{t("inquire")}</span>
                       <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" />
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </article>

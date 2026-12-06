@@ -12,7 +12,8 @@ import {
   Sparkles,
   UserCheck,
 } from "lucide-react";
-import type { TravelStyleKey } from "./Navbar";
+import { Link } from "@/i18n/navigation";
+import { TRAVEL_STYLE_SLUGS, type TravelStyleKey } from "@/lib/travel-styles";
 
 const STYLE_KEYS: TravelStyleKey[] = ["private", "senior", "solo", "honeymoon"];
 
@@ -155,14 +156,21 @@ export default function TravelStylesSection() {
                 </div>
               </div>
 
-              <div className="mt-8 flex items-center justify-between border-t border-line pt-5">
-                <a
-                  href="#contact"
+              <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-5">
+                <Link
+                  href="/about/contact-us"
                   className="group inline-flex items-center gap-2 rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-brand-600"
                 >
                   <span>{t("cta")}</span>
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" />
-                </a>
+                </Link>
+                <Link
+                  href={TRAVEL_STYLE_SLUGS[activeStyle]}
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-brand-600"
+                >
+                  <span>{t(`styles.${activeStyle}.label`)}</span>
+                  <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" />
+                </Link>
               </div>
             </div>
           </div>

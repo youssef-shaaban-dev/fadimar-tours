@@ -5,23 +5,7 @@ import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { ChevronDown, Globe, Menu, X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
-
-export type TravelStyleKey = "private" | "senior" | "solo" | "honeymoon";
-
-export const TRAVEL_STYLE_SLUGS: Record<TravelStyleKey, string> = {
-  private: "/travel-styles/private-tours",
-  senior: "/travel-styles/senior-egypt-tours",
-  solo: "/travel-styles/solo-private-tours",
-  honeymoon: "/travel-styles/honeymoon-tours",
-};
-
-export function selectTravelStyleAndScroll(style: TravelStyleKey) {
-  if (typeof window !== "undefined") {
-    window.dispatchEvent(new CustomEvent("fadimar:select-style", { detail: style }));
-    const el = document.getElementById("travel-styles");
-    el?.scrollIntoView({ behavior: "smooth" });
-  }
-}
+import { TRAVEL_STYLE_SLUGS } from "@/lib/travel-styles";
 
 export default function Navbar() {
   const t = useTranslations("Nav");

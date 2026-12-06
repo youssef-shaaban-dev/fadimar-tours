@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Anchor, ArrowUpRight, BedDouble, Compass } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 
 type FilterType = "all" | "cruiser" | "dahabiya";
 const CRUISE_KEYS = ["zahra", "dahabiya", "horizon"] as const;
@@ -116,13 +117,13 @@ export default function CruisesSection() {
                   <span className="font-display text-lg font-semibold text-ink-900">
                     {t(`items.${key}.price`)}
                   </span>
-                  <a
-                    href="#contact"
+                  <Link
+                    href="/about/contact-us"
                     className="inline-flex items-center gap-1.5 rounded-full border border-ink/20 bg-white px-4 py-2 text-xs font-semibold text-ink transition-all hover:border-brand-500 hover:bg-brand-500 hover:text-white"
                   >
                     <span>{t("reserve")}</span>
                     <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" />
-                  </a>
+                  </Link>
                   </div>
                 </div>
               </div>

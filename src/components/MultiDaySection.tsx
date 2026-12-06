@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { ArrowUpRight, CalendarDays, MapPin } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 
 const MULTIDAY_KEYS = ["classic7", "grand10", "odyssey14"] as const;
 
@@ -83,13 +84,13 @@ export default async function MultiDaySection() {
                   </div>
 
                   <div className="mt-auto pt-6">
-                    <a
-                      href="#contact"
+                    <Link
+                      href="/about/contact-us"
                       className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-line bg-white px-4 py-2.5 text-xs font-semibold text-ink transition-all hover:border-brand-500 hover:bg-brand-500 hover:text-white"
                     >
                       <span>{t("exploreCta")}</span>
                       <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" />
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </article>

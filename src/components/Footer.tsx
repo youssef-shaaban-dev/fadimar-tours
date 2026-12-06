@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Globe } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
-import { TRAVEL_STYLE_SLUGS } from "./Navbar";
+import { TRAVEL_STYLE_SLUGS } from "@/lib/travel-styles";
 
 export default function Footer() {
   const tFooter = useTranslations("Footer");
