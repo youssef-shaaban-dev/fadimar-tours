@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   images: {
     formats: ["image/avif", "image/webp"],
+    unoptimized:true,
   },
   turbopack: {
     rules: {
