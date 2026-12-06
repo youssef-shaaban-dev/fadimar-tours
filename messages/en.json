@@ -1,0 +1,521 @@
+{
+  "Metadata": {
+    "title": "Fadimar Tours — Luxury Private Egypt Tours & Nile Cruises",
+    "description": "Tailored luxury Egypt tour packages, private Nile cruises, dahabiyas, and bespoke travel styles curated by local Egyptologists."
+  },
+  "Nav": {
+    "packages": "Egypt Tours Packages",
+    "cruises": "Luxury Nile Cruises",
+    "travelStyles": "Travel Styles",
+    "privateTours": "Private Tours",
+    "seniorTours": "Senior Egypt Tours",
+    "soloTours": "Solo Private Tours",
+    "honeymoonTours": "Honeymoon Tours",
+    "multiDay": "Multi-Day Experience",
+    "aboutUs": "About Us",
+    "ourStory": "Our Story",
+    "whyFadimar": "Why Travel With Fadimar",
+    "contactUs": "Contact Us",
+    "travelGuide": "Egypt Travel Guide",
+    "switchLang": "العربية",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Hero": {
+    "eyebrow": "Bespoke Egyptian Journeys • Curated in Cairo",
+    "title": "Discover Egypt in Quiet Luxury",
+    "subtitle": "From private sunrise access at the Great Pyramids to candlelit dahabiyas drifting past Aswan, every itinerary is crafted around your pace with dedicated Egyptologists.",
+    "primaryCta": "Explore Tour Packages",
+    "secondaryCta": "View Luxury Nile Cruises",
+    "strip": {
+      "packages": "Egypt Packages",
+      "cruises": "Nile Cruises",
+      "private": "Private Tours",
+      "senior": "Senior Tours",
+      "solo": "Solo Private",
+      "honeymoon": "Honeymoon",
+      "multiDay": "Multi-Day",
+      "guide": "Travel Guide"
+    },
+    "trust": {
+      "experts": "Licensed Egyptologist Guides",
+      "private": "100% Private Chauffeur Fleet",
+      "concierge": "24/7 Local Concierge in Egypt",
+      "transparent": "Transparent Tailored Pricing"
+    }
+  },
+  "Packages": {
+    "eyebrow": "Signature Collection",
+    "title": "Egypt Tours Packages",
+    "subtitle": "Handcrafted private itineraries pairing iconic antiquities with serene 5-star sanctuaries and seamless domestic logistics.",
+    "from": "From",
+    "perGuest": "/ guest",
+    "inquire": "Request Itinerary",
+    "items": {
+      "imperial": {
+        "tag": "Cairo & Giza",
+        "duration": "5 Days • Private",
+        "title": "Imperial Cairo, Giza Plateau & Grand Egyptian Museum",
+        "desc": "Early-morning private access around the Great Sphinx, curated galleries at the Grand Egyptian Museum, and Nile-view suite stays.",
+        "price": "$1,450",
+        "highlights": ["Private Egyptologist", "GEM VIP Galleries", "5★ Nile-View Stay"]
+      },
+      "pharaohs": {
+        "tag": "Cairo • Luxor • Aswan",
+        "duration": "8 Days • Luxury",
+        "title": "Pharaohs & Temples: Pyramids, Karnak & Abu Simbel",
+        "desc": "Fly effortlessly between Cairo and Upper Egypt with private temple openings, Karnak at golden hour, and Abu Simbel by dawn.",
+        "price": "$2,690",
+        "highlights": ["Domestic Flights", "Abu Simbel Included", "Boutique Stays"]
+      },
+      "redsea": {
+        "tag": "Nile & Red Sea",
+        "duration": "10 Days • Signature",
+        "title": "Antiquities of Luxor & Red Sea Coral Sanctuary",
+        "desc": "Balance ancient Valley of the Kings exploration with four restorative nights in a secluded Red Sea beachfront pavilion.",
+        "price": "$3,180",
+        "highlights": ["Valley of the Kings", "Private Yacht Day", "All Transfers"]
+      }
+    }
+  },
+  "Cruises": {
+    "eyebrow": "Sailing Upper Egypt",
+    "title": "Luxury Nile Cruises",
+    "subtitle": "Drift between Luxor and Aswan aboard intimate wooden dahabiyas or flagship five-star cruisers with gourmet dining and private shore excursions.",
+    "tabs": {
+      "all": "All Vessels",
+      "cruiser": "5-Star Cruisers",
+      "dahabiya": "Private Dahabiyas"
+    },
+    "routeLabel": "Route",
+    "cabinsLabel": "Suites",
+    "reserve": "Check Sailings",
+    "items": {
+      "zahra": {
+        "type": "cruiser",
+        "badge": "Flagship 5★ Cruiser",
+        "title": "Royal Nile Panorama Cruiser",
+        "route": "Luxor ↔ Aswan • 4 or 7 Nights",
+        "cabins": "27 Panoramic Suites",
+        "desc": "Floor-to-ceiling Nile views, rooftop infinity pool, holistic spa, and private Egyptologist shore visits at Kom Ombo and Edfu.",
+        "price": "$2,150"
+      },
+      "dahabiya": {
+        "type": "dahabiya",
+        "badge": "Intimate Sailing Yacht",
+        "title": "The Golden Sail Dahabiya",
+        "route": "Esna → Aswan • 5 Nights",
+        "cabins": "8 Handcrafted Cabins",
+        "desc": "Wind-powered serenity docking at untouched Nile islands, lantern-lit riverbank dinners, and private chef menus.",
+        "price": "$2,890"
+      },
+      "horizon": {
+        "type": "cruiser",
+        "badge": "Ultra-Luxury Sanctuary",
+        "title": "Sovereign Sanctuary Vessel",
+        "route": "Aswan → Luxor • 4 Nights",
+        "cabins": "18 Balcony Suites",
+        "desc": "Private butler service, curated sunset felucca sails around Elephantine Island, and unhurried morning temple arrivals.",
+        "price": "$2,480"
+      }
+    }
+  },
+  "TravelStyles": {
+    "eyebrow": "Tailored Around You",
+    "title": "Travel Styles",
+    "subtitle": "Every traveler experiences Egypt differently. Select a travel style below to preview how Fadimar personalizes pacing, stays, and privileges.",
+    "includedTitle": "Signature Inclusions",
+    "cta": "Design This Style",
+    "styles": {
+      "private": {
+        "label": "Private Tours",
+        "badge": "100% Bespoke",
+        "headline": "Private Tours Crafted Exclusively for Your Party",
+        "desc": "Travel entirely on your own schedule with a private air-conditioned luxury vehicle, dedicated chauffeur, and senior Egyptologist who adapts every stop to your curiosity.",
+        "pace": "Flexible Daily Rhythm",
+        "stay": "Handpicked 5★ Heritage Hotels",
+        "inclusions": [
+          "Private entrance timing to beat midday crowds",
+          "Dedicated Cairo, Luxor & Aswan ground hosts",
+          "Curated culinary stops from Nile terraces to authentic local tables",
+          "Seamless VIP airport fast-track from touchdown to departure"
+        ]
+      },
+      "senior": {
+        "label": "Senior Egypt Tours",
+        "badge": "Comfort-First Pacing",
+        "headline": "Senior Egypt Tours with Unhurried Comfort & Care",
+        "desc": "Thoughtfully paced itineraries with minimal walking distances, elevator-equipped 5-star Nile cruisers, late morning starts, and attentive assistance at every monument.",
+        "pace": "Gentle & Unhurried",
+        "stay": "Accessible Ground-Floor & Nile Suites",
+        "inclusions": [
+          "Direct VIP vehicle drop-off closest to temple entrances",
+          "Shaded rest stops, chilled towels, and hydration service throughout",
+          "Single-unpacking multi-night stays and smooth domestic flights",
+          "24/7 dedicated concierge and medical-priority coordination"
+        ]
+      },
+      "solo": {
+        "label": "Solo Private Tours",
+        "badge": "Safe & Enriching",
+        "headline": "Solo Private Tours with Trusted Local Companionship",
+        "desc": "Explore Egypt independently with zero compromise on safety or luxury. Enjoy one-on-one storytelling from vetted guides and seamless door-to-door care.",
+        "pace": "Curated Personal Discovery",
+        "stay": "Boutique Sanctuaries & River Cabins",
+        "inclusions": [
+          "Same dedicated Egyptologist & driver team for true peace of mind",
+          "Handpicked boutique hotels known for warm hospitality and security",
+          "Flexible photography stops, artisan visits, and quiet tea breaks",
+          "Direct WhatsApp concierge line available around the clock"
+        ]
+      },
+      "honeymoon": {
+        "label": "Honeymoon Tours",
+        "badge": "Romance on the Nile",
+        "headline": "Honeymoon Tours Wrapped in Golden Nile Romance",
+        "desc": "Celebrate your new chapter with sunset felucca sails in Aswan, candlelit terraces above the Nile, hot air balloons over Luxor, and secluded Red Sea villas.",
+        "pace": "Romantic & Indulgent",
+        "stay": "Private-Pool Villas & Nile Balcony Suites",
+        "inclusions": [
+          "Private candlelit dinner overlooking Philae or Aswan islands",
+          "Couples spa rituals and rose-petal suite welcomes",
+          "Sunrise hot air balloon flight over the West Bank of Luxor",
+          "Complimentary private photographer session at golden hour"
+        ]
+      }
+    }
+  },
+  "MultiDay": {
+    "eyebrow": "Grand Expeditions",
+    "title": "Multi-Day Experience",
+    "subtitle": "Seamless end-to-end journeys linking Cairo, Upper Egypt, Lake Nasser, and coastal retreats into one effortless narrative.",
+    "daysLabel": "Days",
+    "exploreCta": "Explore Route",
+    "items": {
+      "classic7": {
+        "days": "7",
+        "tag": "Cairo • Aswan • Luxor",
+        "title": "7-Day Nile Valley & Pyramids Anthology",
+        "desc": "The quintessential Egyptian arc: Giza Plateau, three nights gliding down the Nile, and the painted tombs of Thebes.",
+        "route": ["Day 1–2: Giza & GEM", "Day 3–5: Nile Cruise", "Day 6–7: Luxor & Cairo"]
+      },
+      "grand10": {
+        "days": "10",
+        "tag": "Cairo • Dahabiya • Abu Simbel",
+        "title": "10-Day Royal Heritage & Private Dahabiya",
+        "desc": "Combines Old Cairo's historic mosques and bazaars with five serene nights aboard a boutique dahabiya and Abu Simbel.",
+        "route": ["Day 1–3: Historic Cairo", "Day 4–8: Esna to Aswan Sail", "Day 9–10: Abu Simbel Dawn"]
+      },
+      "odyssey14": {
+        "days": "14",
+        "tag": "Complete Egypt",
+        "title": "14-Day Grand Egypt: Antiquities, Nile & Red Sea",
+        "desc": "Our flagship fortnight spanning Alexandria or Cairo, Luxor & Aswan in depth, and four barefoot luxury days on the Red Sea.",
+        "route": ["Day 1–4: Cairo & Saqqara", "Day 5–9: Luxor & Aswan", "Day 10–14: Red Sea Retreat"]
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "About Us",
+    "storyBadge": "Our Story",
+    "title": "Crafted in Egypt, Rooted in Warm Hospitality",
+    "storyP1": "Fadimar Tours was founded in Cairo with a clear purpose: to replace rushed group bus schedules with deeply personal, serene journeys across our homeland.",
+    "storyP2": "Every route is walked, timed, and refined by our own local team—from choosing the exact morning light at Karnak to partnering with captains who know every bend of the Nile.",
+    "whyTitle": "Why Travel With Fadimar",
+    "pillars": {
+      "egyptologists": {
+        "title": "Scholar Egyptologists",
+        "desc": "Licensed university-trained historians who bring hieroglyphs and living Egyptian culture to life."
+      },
+      "logistics": {
+        "title": "Effortless Door-to-Door Care",
+        "desc": "Airport meet-and-assist, private late-model vehicles, and zero hidden fees from arrival to departure."
+      },
+      "stays": {
+        "title": "Vetted Sanctuaries",
+        "desc": "Personally inspected heritage palaces, boutique dahabiyas, and quiet Nile-view suites."
+      },
+      "concierge": {
+        "title": "24/7 Real-Human Concierge",
+        "desc": "Direct access to our Cairo operations desk anytime you wish to adjust a plan or add a moment."
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "Contact Us",
+    "title": "Begin Your Tailored Egypt Itinerary",
+    "subtitle": "Share your preferred dates and travel style. Our senior travel designers respond within 4 business hours with a custom proposal.",
+    "location": "Cairo & Luxor, Egypt",
+    "hours": "Daily Concierge • 08:00 – 23:00 EET",
+    "emailLabel": "concierge@fadimartours.com",
+    "phoneLabel": "+20 2 2735 8400",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "e.g. Nadia Mansour",
+      "email": "Email Address",
+      "emailPlaceholder": "you@domain.com",
+      "style": "Preferred Travel Style",
+      "guests": "Travelers & Duration",
+      "guestsPlaceholder": "e.g. 2 guests • 8 days in November",
+      "notes": "Places or Moments You Dream Of",
+      "notesPlaceholder": "Tell us if you would love a private dahabiya, Abu Simbel, senior-paced touring, or a honeymoon terrace...",
+      "submit": "Send Private Inquiry",
+      "successTitle": "Thank you — Your Inquiry Is with Our Cairo Designers",
+      "successBody": "We have received your preferences and will craft a personalized Egypt proposal for you shortly.",
+      "reset": "Send Another Request"
+    }
+  },
+  "Guide": {
+    "eyebrow": "Editorial Insights",
+    "title": "Egypt Travel Guide",
+    "subtitle": "Practical wisdom, seasonal timing, and cultural etiquette written by our local guides so you travel with quiet confidence.",
+    "readMore": "Read Guide",
+    "close": "Close",
+    "minRead": "min read",
+    "articles": {
+      "season": {
+        "tag": "Planning",
+        "readTime": "4",
+        "title": "When to Visit Egypt: Golden Months from October to April",
+        "excerpt": "How temperatures shift between Cairo, Luxor, Aswan, and the Red Sea—and how to choose the quietest weeks at major temples.",
+        "body": [
+          "From October through April, daytime highs in Luxor and Aswan hover comfortably between 22°C and 28°C, making temple walks and open-deck Nile sailing effortless.",
+          "For travelers seeking the serene shoulder sweet spot, late October, November, and February offer luminous golden light with fewer crowds than the holiday fortnight in late December.",
+          "In summer months, Fadimar designs early-dawn monument arrivals paired with shaded afternoons aboard air-conditioned sanctuaries and Red Sea coastal breezes."
+        ]
+      },
+      "dahabiya": {
+        "tag": "Nile Sailing",
+        "readTime": "5",
+        "title": "Nile Cruise vs. Private Dahabiya: Choosing Your Vessel",
+        "excerpt": "Comparing 5-star panoramic cruisers with intimate 8-cabin sailing yachts along the Esna–Aswan stretch.",
+        "body": [
+          "Five-star Nile cruisers excel for travelers seeking spacious resort amenities: panoramic pools, full spas, elevators, and classic 4- or 7-night Luxor–Aswan schedules.",
+          "By contrast, a traditional dahabiya sails quietly under wind power, mooring at remote Nile islands and sandstone quarries unreachable by large vessels.",
+          "Both options include your private Fadimar Egyptologist for unhurried, deeply informative shore visits."
+        ]
+      },
+      "etiquette": {
+        "tag": "Culture & Comfort",
+        "readTime": "3",
+        "title": "Packing, Dress & Cultural Etiquette Across Egypt",
+        "excerpt": "Breathable linen layers, photography permissions inside tombs, and effortless tipping customs explained clearly.",
+        "body": [
+          "Pack light natural fabrics—linen, cotton, and a warm evening layer for breezy Nile decks after sunset between November and March.",
+          "When visiting historic mosques, modest shoulder and knee coverage is appreciated; scarves and shoe covers are thoughtfully provided when needed.",
+          "With Fadimar private tours, all standard tipping and monument logistics can be pre-arranged so you never have to worry about small change."
+        ]
+      }
+    }
+  },
+  "Footer": {
+    "tagline": "Curating private, unhurried journeys through Egypt's timeless wonders—from Giza and Old Cairo to Luxor, Aswan, and the Red Sea.",
+    "colExplore": "Experiences",
+    "colStyles": "Travel Styles",
+    "colCompany": "About & Guide",
+    "rights": "Fadimar Tours. All rights reserved.",
+    "crafted": "Crafted in Cairo for discerning travelers."
+  },
+  "Pages": {
+    "Common": {
+      "home": "Home",
+      "customizeCta": "Tailor This Journey",
+      "explorePackages": "Browse All Packages",
+      "talkDesigner": "Speak With a Cairo Designer",
+      "alwaysIncluded": "Included in Every Fadimar Journey"
+    },
+    "Packages": {
+      "eyebrow": "Curated Private Journeys",
+      "title": "Egypt Tours Packages",
+      "subtitle": "Handcrafted private itineraries pairing iconic monuments with serene 5-star Nile-view sanctuaries and seamless domestic flights.",
+      "filters": {
+        "all": "All Packages",
+        "classic": "Cairo & Classics",
+        "nile": "Nile & Red Sea",
+        "oasis": "Coastal & Southern"
+      },
+      "extra": {
+        "alexandria": {
+          "category": "oasis",
+          "tag": "Cairo & Alexandria",
+          "duration": "6 Days • Private",
+          "title": "Mediterranean Heritage: Cairo, Giza & Royal Alexandria",
+          "desc": "Pair Giza's ancient plateau with the Bibliotheca Alexandrina, Roman Catacombs, and Mediterranean seafront dining.",
+          "price": "$1,680",
+          "highlights": ["Private Chauffeur", "Bibliotheca Tour", "5★ Coastal Stay"]
+        },
+        "abusimbel": {
+          "category": "classic",
+          "tag": "Aswan & Abu Simbel",
+          "duration": "6 Days • Luxury",
+          "title": "Nubian Majesty: Philae Island, Aswan & Abu Simbel",
+          "desc": "Unwind along the tranquil granite cataracts of Aswan with sunrise flights to Ramesses II's rock-cut temples.",
+          "price": "$2,240",
+          "highlights": ["Abu Simbel Flights", "Nubian Village", "Private Felucca"]
+        },
+        "grandnile": {
+          "category": "nile",
+          "tag": "Cairo • Nile • Hurghada",
+          "duration": "12 Days • Signature",
+          "title": "Grand Nile & Red Sea Coral Retreat",
+          "desc": "Seven nights exploring Cairo and sailing Luxor to Aswan, finishing with four quiet days on a private Red Sea reef.",
+          "price": "$3,490",
+          "highlights": ["5★ Nile Cruiser", "Red Sea Suite", "VIP Airport Assist"]
+        }
+      },
+      "guarantees": {
+        "guides": {
+          "title": "Dedicated Egyptologist",
+          "desc": "An accredited scholar accompanies your party throughout every temple, museum, and tomb."
+        },
+        "flights": {
+          "title": "Seamless Domestic Air",
+          "desc": "Curated morning flights between Cairo, Luxor, Aswan, and the Red Sea with VIP tarmac transfers."
+        },
+        "tickets": {
+          "title": "Pre-Booked Entries",
+          "desc": "All monument passes and museum timed entries secured ahead of arrival so you never wait in line."
+        },
+        "flexibility": {
+          "title": "Private Daily Pacing",
+          "desc": "Start earlier for golden sunrise light or enjoy unhurried breakfasts—every day bends to your mood."
+        }
+      }
+    },
+    "Cruises": {
+      "eyebrow": "Sailing Upper Egypt",
+      "title": "Luxury Nile Cruises",
+      "subtitle": "Drift between Luxor and Aswan aboard flagship 5-star vessels or intimate 8-cabin wooden dahabiyas with private shore excursions.",
+      "routeTitle": "Classic Upper Egypt Sailing Route",
+      "routeSubtitle": "Every mile between Luxor and Aswan reveals a new riverside sanctuary timed for peaceful morning and sunset arrivals.",
+      "stops": [
+        { "city": "Luxor", "detail": "Embarkation • Karnak, Luxor Temple & Valley of the Kings" },
+        { "city": "Esna Lock", "detail": "Scenic river crossing aboard your sundeck with afternoon tea" },
+        { "city": "Edfu", "detail": "Dawn arrival at the remarkably preserved Temple of Horus" },
+        { "city": "Kom Ombo", "detail": "Twin riverside temple of Sobek & Haroeris glowing at dusk" },
+        { "city": "Aswan", "detail": "Philae Island, Granite Quarries & sunset felucca sails" }
+      ],
+      "charterEyebrow": "Private Experience",
+      "charterTitle": "Private Dahabiya & Chef-Curated River Dining",
+      "charterBody": "For families, honeymooners, and small groups, Fadimar arranges full-vessel dahabiya charters where every anchorage, sunset riverbank barbecue, and farm-to-deck menu is tailored solely to your guests."
+    },
+    "TravelStyles": {
+      "eyebrow": "Tailored Travel Styles",
+      "title": "Travel Styles",
+      "subtitle": "Choose the rhythm that reflects how you love to travel—from effortless senior pacing to intimate Nile honeymoons.",
+      "otherStyles": "Explore Other Travel Styles",
+      "sampleEyebrow": "Curated Rhythm",
+      "sampleTitle": "A Glimpse Inside This Travel Style",
+      "viewStyle": "Explore Style Details",
+      "samples": {
+        "private": [
+          { "day": "01", "title": "Cairo VIP Arrival & Nile Check-In", "desc": "Fast-track immigration meet-and-assist followed by a private sunset drive to your Nile-view sanctuary." },
+          { "day": "02", "title": "Sunrise Giza Plateau & GEM", "desc": "Beat the midday tour buses at the Great Sphinx before a scholar-led walk through the Grand Egyptian Museum." },
+          { "day": "03", "title": "Luxor West Bank & Karnak Dusk", "desc": "Short domestic flight south, private Valley of the Kings entry, and Karnak's columns bathed in late-afternoon gold." },
+          { "day": "04", "title": "Aswan Islands & Philae Sanctuary", "desc": "Motorboat crossing to Philae Island and an unhurried afternoon felucca sail around Elephantine." }
+        ],
+        "senior": [
+          { "day": "01", "title": "Calm Airport Welcome & Ground Suite", "desc": "Baggage handling from plane to suite with elevator-accessible rooms and restful evening dining." },
+          { "day": "02", "title": "Paced Pyramids Panorama & Museum", "desc": "Closest vehicle access points, shaded rest pavilions, and comfortable seating stops with chilled refreshments." },
+          { "day": "03", "title": "Elevator-Equipped 5★ Nile Cruiser", "desc": "Unpack once for 4 nights while gliding gently between temples with zero daily hotel transfers." },
+          { "day": "04", "title": "Aswan Botanical Gardens & High Tea", "desc": "Breezy late-afternoon boat ride and historic terrace tea overlooking the Nile cataracts." }
+        ],
+        "solo": [
+          { "day": "01", "title": "Trusted Cairo Host & Boutique Stay", "desc": "Warm personal welcome by your dedicated host and check-in at a vetted, serene Zamalek or Giza hotel." },
+          { "day": "02", "title": "One-on-One Egyptologist Discovery", "desc": "Ask every question at your own pace with flexible pauses for photography and authentic local coffee." },
+          { "day": "03", "title": "Intimate Dahabiya Cabin Along the Nile", "desc": "Sail alongside a small circle of thoughtful travelers or reserve quiet deck space for reading and journaling." },
+          { "day": "04", "title": "Artisan Studios & Sunset Felucca", "desc": "Curated visits to alabaster workshops and peaceful golden-hour sailing in Aswan." }
+        ],
+        "honeymoon": [
+          { "day": "01", "title": "Rose-Petal Nile Suite & Rooftop Dinner", "desc": "Private VIP arrival and celebratory candlelit tasting menu overlooking the illuminated Nile." },
+          { "day": "02", "title": "Private Sphinx Dawn & Couples Spa", "desc": "Quiet early photos at Giza followed by restorative hammam and aromatic oil rituals." },
+          { "day": "03", "title": "Hot Air Balloon & Balcony Cruise Suite", "desc": "Float over Luxor's temples at sunrise before boarding a private balcony suite sailing south." },
+          { "day": "04", "title": "Lantern-Lit Aswan Terrace & Red Sea Villa", "desc": "Private waterside dinner in Aswan and secluded beachfront days beside turquoise reefs." }
+        ]
+      }
+    },
+    "MultiDay": {
+      "eyebrow": "Grand Expeditions",
+      "title": "Multi-Day Experience",
+      "subtitle": "Seamless multi-region journeys combining Cairo, Upper Egypt, Abu Simbel, and the Red Sea with zero logistical friction.",
+      "logisticsEyebrow": "Seamless Execution",
+      "logisticsTitle": "How Every Multi-Day Journey Stays Effortless",
+      "logisticsItems": [
+        { "title": "Synchronized Flights", "desc": "Direct morning connections eliminate overnight train fatigue and maximize temple daylight." },
+        { "title": "Luggage Concierge", "desc": "Bags are tagged, transferred, and delivered straight inside each hotel suite or river cabin." },
+        { "title": "Balanced Cadence", "desc": "Every intensive archaeological morning is paired with unhurried riverside or coastal afternoons." }
+      ]
+    },
+    "OurStory": {
+      "eyebrow": "About Us • Our Story",
+      "title": "Rooted in Cairo, Built for Quiet Luxury",
+      "subtitle": "How Fadimar Tours grew from a family passion for Egyptology and warm Egyptian hospitality into a boutique private travel house.",
+      "milestonesTitle": "Our Journey Through the Years",
+      "milestones": [
+        { "year": "2014", "title": "Founded in Cairo", "desc": "Established by local specialists committed to private, scholar-led cultural touring." },
+        { "year": "2018", "title": "Upper Egypt & Dahabiya Guild", "desc": "Opened dedicated Luxor & Aswan operations and partnered with boutique wooden dahabiyas." },
+        { "year": "2022", "title": "Senior & Solo Comfort Standards", "desc": "Introduced dedicated accessibility, senior-pacing, and solo-traveler care protocols." },
+        { "year": "2026", "title": "Bespoke Digital Concierge", "desc": "Serving discerning travelers worldwide with 4-hour custom itinerary design from Cairo." }
+      ],
+      "valuesTitle": "What Guides Every Decision",
+      "values": [
+        { "title": "Respect for Heritage", "desc": "We partner with local communities, conservation-minded captains, and certified historians." },
+        { "title": "Unrushed Authenticity", "desc": "We believe Egypt is felt deepest in silence at dawn—not through a megaphone in a crowd." },
+        { "title": "Human Warmth", "desc": "Guests arrive as clients and depart with real friends across Cairo, Luxor, and Aswan." }
+      ]
+    },
+    "WhyFadimar": {
+      "eyebrow": "About Us • Our Promise",
+      "title": "Why Travel With Fadimar",
+      "subtitle": "Six tangible commitments that separate a private Fadimar itinerary from standardized group packages.",
+      "compareTitle": "The Fadimar Private Standard vs. Typical Group Tours",
+      "compareFadimar": "Fadimar Private Standard",
+      "compareGroup": "Standard Group Tours",
+      "rows": [
+        { "topic": "Group Size & Vehicle", "fadimar": "100% private for your party in a late-model chauffeured vehicle", "group": "25–45 strangers sharing fixed bus seats" },
+        { "topic": "Daily Start Times", "fadimar": "Tailored to sunrise access or relaxed mornings at your choice", "group": "Rigid 05:30 AM lobby calls regardless of preference" },
+        { "topic": "Shopping Stops", "fadimar": "Zero forced commissions or unsolicited bazaar detours", "group": "Mandatory factory and souvenir shop stops" },
+        { "topic": "Pricing Transparency", "fadimar": "Clear line-by-line quote with monument entries & flights included", "group": "Low base price with costly add-on excursions later" }
+      ]
+    },
+    "Contact": {
+      "eyebrow": "About Us • Contact Us",
+      "title": "Connect With Our Cairo Travel Designers",
+      "subtitle": "Whether you are ready to book or simply sketching dates for next season, our senior specialists are delighted to advise.",
+      "processEyebrow": "From Inquiry to Boarding",
+      "processTitle": "How Your Custom Proposal Takes Shape",
+      "steps": [
+        { "step": "01", "title": "Share Your Rhythm", "desc": "Tell us your dates, party size, and favorite travel style—even a rough wish list is perfect." },
+        { "step": "02", "title": "Proposal Within 4 Hours", "desc": "Receive a tailored route, vetted hotel & vessel options, and transparent all-in pricing." },
+        { "step": "03", "title": "Refine & Arrive Effortlessly", "desc": "We fine-tune every detail together and greet you inside Cairo Airport on arrival day." }
+      ]
+    },
+    "TravelGuide": {
+      "eyebrow": "Editorial Insights",
+      "title": "Egypt Travel Guide",
+      "subtitle": "Field-tested planning advice, Nile vessel comparisons, seasonal weather insights, and cultural etiquette from our guides.",
+      "filterAll": "All Guides",
+      "factsEyebrow": "At a Glance",
+      "factsTitle": "Essential Egypt Practicalities",
+      "facts": [
+        { "label": "Currency", "value": "Egyptian Pound (EGP) • Cards widely accepted in 5★ hotels" },
+        { "label": "Entry Visa", "value": "Visa-on-arrival or official e-Visa for most nationalities" },
+        { "label": "Peak Season", "value": "October – April (20°C–28°C pleasant sunny days)" },
+        { "label": "Power & Voltage", "value": "220V / 50Hz • European Type C / F two-pin plugs" }
+      ],
+      "extra": {
+        "photography": {
+          "tag": "Culture & Comfort",
+          "readTime": "4",
+          "title": "Museum & Tomb Etiquette: Photography, Light & Quiet Spaces",
+          "excerpt": "Where smartphone photos are welcomed, when flash is restricted to protect ancient pigments, and tips for dawn lighting.",
+          "body": [
+            "Across Giza, Karnak, and Philae, personal smartphone and mirrorless photography is warmly welcomed without extra fees.",
+            "Inside painted tombs in the Valley of the Kings and the Royal Mummies halls, flash is never permitted in order to preserve 3,000-year-old mineral pigments.",
+            "Your Fadimar Egyptologist knows the exact sunlit angles and quietest courtyards so you capture timeless memories respectfully."
+          ]
+        }
+      }
+    }
+  }
+}
