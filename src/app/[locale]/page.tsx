@@ -2,15 +2,13 @@ import { hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import PackagesSection from "@/components/PackagesSection";
-import CruisesSection from "@/components/CruisesSection";
-import TravelStylesSection from "@/components/TravelStylesSection";
-import MultiDaySection from "@/components/MultiDaySection";
-import AboutAndContactSection from "@/components/AboutAndContactSection";
-import GuideSection from "@/components/GuideSection";
-import Footer from "@/components/Footer";
+import HeroSection from "@/components/home/HeroSection";
+import PackagesSection from "@/components/packages/PackagesSection";
+import CruisesSection from "@/components/cruises/CruisesSection";
+import TravelStylesSection from "@/components/travel-styles/TravelStylesSection";
+import MultiDaySection from "@/components/multi-day/MultiDaySection";
+import AboutAndContactSection from "@/components/about/AboutAndContactSection";
+import GuideSection from "@/components/travel-guide/GuideSection";
 
 export default async function HomePage({
   params,
@@ -26,18 +24,14 @@ export default async function HomePage({
   setRequestLocale(locale);
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <Navbar />
-      <main className="flex-1">
-        <HeroSection />
-        <PackagesSection />
-        <CruisesSection />
-        <TravelStylesSection />
-        <MultiDaySection />
-        <AboutAndContactSection />
-        <GuideSection />
-      </main>
-      <Footer />
-    </div>
+    <>
+      <HeroSection />
+      <PackagesSection />
+      <CruisesSection />
+      <TravelStylesSection />
+      <MultiDaySection />
+      <AboutAndContactSection />
+      <GuideSection />
+    </>
   );
 }
