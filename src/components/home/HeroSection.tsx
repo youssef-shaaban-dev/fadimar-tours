@@ -76,27 +76,27 @@ export default async function HeroSection() {
           className="grain pointer-events-none absolute inset-0 opacity-35"
         />
 
-        {/* Upper Sky Zone: Eyebrow + Single-Line Headline Above the Temple */}
+        {/* Upper Sky Zone: Eyebrow + Headline Above the Temple */}
         <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center px-4 text-center sm:px-6">
-          <div className="inline-flex items-center gap-2 rounded-full border border-gold-400/35 bg-black/45 px-4 py-1 text-[11px] font-medium tracking-[0.14em] text-gold-300 uppercase backdrop-blur-md sm:text-xs">
-            <Sparkles className="h-3.5 w-3.5 text-gold-400" />
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-gold-400/35 bg-black/45 px-3 py-1 text-[10px] font-medium tracking-[0.1em] text-gold-300 uppercase backdrop-blur-md sm:gap-2 sm:px-4 sm:text-xs sm:tracking-[0.14em]">
+            <Sparkles className="h-3 w-3 shrink-0 text-gold-400 sm:h-3.5 sm:w-3.5" />
             <span className="font-caps">{t("eyebrow")}</span>
           </div>
 
-          <h1 className="font-display mt-1.5 max-w-5xl text-3xl font-semibold leading-[1.1] tracking-tight text-cream drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)] sm:text-4xl lg:text-[2.85rem]">
+          <h1 className="font-display mt-2 max-w-5xl text-[1.7rem] font-semibold leading-[1.12] tracking-tight text-cream drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)] sm:mt-1.5 sm:text-4xl lg:text-[2.85rem]">
             {t("title")}
           </h1>
         </div>
 
         {/* Open Center Window Leaving Philae Temple & Nile Sailboats Unobstructed */}
-        <div className="min-h-[260px] flex-1 sm:min-h-[380px]" aria-hidden="true" />
+        <div className="min-h-[250px] flex-1 sm:min-h-[380px]" aria-hidden="true" />
 
-        {/* Lower Water Zone: Unified Frosted-Glass & Gold CTA Dock */}
+        {/* Lower Water Zone: Sleek Stacked Pills on Mobile, Unified Glass Dock on Desktop */}
         <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-4 text-center sm:px-6">
-          <div className="inline-flex flex-wrap items-center justify-center gap-1.5 rounded-full border border-gold-300/35 bg-black/45 p-1.5 shadow-[0_20px_50px_rgba(0,0,0,0.45)] backdrop-blur-md">
+          <div className="flex w-full max-w-[270px] flex-col items-stretch gap-2.5 sm:inline-flex sm:w-auto sm:max-w-none sm:flex-row sm:items-center sm:gap-1.5 sm:rounded-full sm:border sm:border-gold-300/35 sm:bg-black/45 sm:p-1.5 sm:shadow-[0_20px_50px_rgba(0,0,0,0.45)] sm:backdrop-blur-md">
             <Link
               href="/packages"
-              className="group inline-flex items-center gap-2 rounded-full bg-cream px-6 py-2.5 text-sm font-semibold text-ink-900 shadow-xs transition-all duration-200 hover:bg-gold-300 sm:px-7 sm:py-3"
+              className="group inline-flex items-center justify-center gap-2 rounded-full bg-cream px-6 py-2.5 text-sm font-semibold text-ink-900 shadow-[0_10px_28px_rgba(0,0,0,0.35)] transition-all duration-200 hover:bg-gold-300 sm:px-7 sm:py-3 sm:shadow-xs"
             >
               <span>{t("primaryCta")}</span>
               <ArrowRight className="h-4 w-4 text-brand-600 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" />
@@ -109,7 +109,7 @@ export default async function HeroSection() {
 
             <Link
               href="/cruises"
-              className="group inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-sm font-medium text-cream/95 transition-all duration-200 hover:bg-white/10 hover:text-gold-300 sm:px-7 sm:py-3"
+              className="group inline-flex items-center justify-center gap-2 rounded-full border border-gold-300/40 bg-black/50 px-6 py-2.5 text-sm font-medium text-cream/95 backdrop-blur-md transition-all duration-200 hover:bg-white/10 hover:text-gold-300 sm:border-0 sm:bg-transparent sm:px-7 sm:py-3 sm:backdrop-blur-none"
             >
               <Sailboat className="h-4 w-4 text-gold-300 transition-transform duration-300 group-hover:-translate-y-0.5" />
               <span>{t("secondaryCta")}</span>
