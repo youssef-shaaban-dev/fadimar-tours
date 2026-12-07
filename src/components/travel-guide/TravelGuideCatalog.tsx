@@ -207,7 +207,7 @@ export default function TravelGuideCatalog() {
                 {tBase("close")}
               </button>
               <Link
-                href="/about/contact-us"
+                href="/about-us/contact-us"
                 onClick={() => setActiveId(null)}
                 className="rounded-full bg-brand-500 px-5 py-2 text-xs font-semibold text-white hover:bg-brand-600"
               >

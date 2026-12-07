@@ -51,17 +51,17 @@ export default function Footer() {
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm text-ink-soft">
                 <li>
-                  <Link href="/packages" className="hover:text-brand-600">
+                  <Link href="/egypt-tours-packages" className="hover:text-brand-600">
                     {tNav("packages")}
                   </Link>
                 </li>
                 <li>
-                  <Link href="/cruises" className="hover:text-brand-600">
+                  <Link href="/luxury-nile-cruises" className="hover:text-brand-600">
                     {tNav("cruises")}
                   </Link>
                 </li>
                 <li>
-                  <Link href="/multi-day" className="hover:text-brand-600">
+                  <Link href="/multi-day-experience" className="hover:text-brand-600">
                     {tNav("multiDay")}
                   </Link>
                 </li>
@@ -102,22 +102,22 @@ export default function Footer() {
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm text-ink-soft">
                 <li>
-                  <Link href="/about/our-story" className="hover:text-brand-600">
+                  <Link href="/about-us/our-story" className="hover:text-brand-600">
                     {tNav("ourStory")}
                   </Link>
                 </li>
                 <li>
-                  <Link href="/about/why-travel-with-fadimar" className="hover:text-brand-600">
+                  <Link href="/about-us/why-travel-with-fadimar" className="hover:text-brand-600">
                     {tNav("whyFadimar")}
                   </Link>
                 </li>
                 <li>
-                  <Link href="/about/contact-us" className="hover:text-brand-600">
+                  <Link href="/about-us/contact-us" className="hover:text-brand-600">
                     {tNav("contactUs")}
                   </Link>
                 </li>
                 <li>
-                  <Link href="/travel-guide" className="hover:text-brand-600">
+                  <Link href="/egypt-travel-guide" className="hover:text-brand-600">
                     {tNav("travelGuide")}
                   </Link>
                 </li>

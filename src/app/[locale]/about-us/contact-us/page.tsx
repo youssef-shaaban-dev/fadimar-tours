@@ -37,7 +37,7 @@ export default async function ContactUsPage({
         breadcrumbLabel={tNav("contactUs")}
         parentBreadcrumb={{
           label: tAbout("storyBadge"),
-          href: "/about/our-story",
+          href: "/about-us/our-story",
         }}
       />
 

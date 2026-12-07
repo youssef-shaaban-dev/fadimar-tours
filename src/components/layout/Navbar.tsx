@@ -126,15 +126,15 @@ export default function Navbar() {
             className="hidden items-center gap-5 text-[14px] font-medium lg:flex xl:gap-6"
           >
             <Link
-              href="/packages"
-              className={`transition-colors ${linkClass(pathname === "/packages")}`}
+              href="/egypt-tours-packages"
+              className={`transition-colors ${linkClass(pathname === "/egypt-tours-packages")}`}
             >
               {t("packages")}
             </Link>
 
             <Link
-              href="/cruises"
-              className={`transition-colors ${linkClass(pathname === "/cruises")}`}
+              href="/luxury-nile-cruises"
+              className={`transition-colors ${linkClass(pathname === "/luxury-nile-cruises")}`}
             >
               {t("cruises")}
             </Link>
@@ -190,8 +190,8 @@ export default function Navbar() {
             </div>
 
             <Link
-              href="/multi-day"
-              className={`transition-colors ${linkClass(pathname === "/multi-day")}`}
+              href="/multi-day-experience"
+              className={`transition-colors ${linkClass(pathname === "/multi-day-experience")}`}
             >
               {t("multiDay")}
             </Link>
@@ -203,9 +203,9 @@ export default function Navbar() {
               onMouseLeave={() => setOpenDropdown(null)}
             >
               <Link
-                href="/about/our-story"
+                href="/about-us/our-story"
                 className={`inline-flex items-center gap-1 transition-colors ${linkClass(
-                  pathname.startsWith("/about")
+                  pathname.startsWith("/about-us")
                 )}`}
               >
                 <span>{t("aboutUs")}</span>
@@ -221,19 +221,19 @@ export default function Navbar() {
               >
                 <div className="w-56 rounded-2xl border border-line bg-cream/98 p-2 text-ink shadow-[0_18px_40px_rgba(10,34,47,0.16)] backdrop-blur-md">
                   <Link
-                    href="/about/our-story"
+                    href="/about-us/our-story"
                     onClick={() => setOpenDropdown(null)}
                     className={`block rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors hover:bg-sand hover:text-brand-600 ${
-                      pathname === "/about/our-story" ? "bg-sand text-brand-600" : "text-ink"
+                      pathname === "/about-us/our-story" ? "bg-sand text-brand-600" : "text-ink"
                     }`}
                   >
                     {t("ourStory")}
                   </Link>
                   <Link
-                    href="/about/why-travel-with-fadimar"
+                    href="/about-us/why-travel-with-fadimar"
                     onClick={() => setOpenDropdown(null)}
                     className={`block rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors hover:bg-sand hover:text-brand-600 ${
-                      pathname === "/about/why-travel-with-fadimar"
+                      pathname === "/about-us/why-travel-with-fadimar"
                         ? "bg-sand text-brand-600"
                         : "text-ink"
                     }`}
@@ -241,10 +241,10 @@ export default function Navbar() {
                     {t("whyFadimar")}
                   </Link>
                   <Link
-                    href="/about/contact-us"
+                    href="/about-us/contact-us"
                     onClick={() => setOpenDropdown(null)}
                     className={`block rounded-xl px-3.5 py-2.5 text-sm font-medium transition-colors hover:bg-sand hover:text-brand-600 ${
-                      pathname === "/about/contact-us" ? "bg-sand text-brand-600" : "text-ink"
+                      pathname === "/about-us/contact-us" ? "bg-sand text-brand-600" : "text-ink"
                     }`}
                   >
                     {t("contactUs")}
@@ -254,8 +254,8 @@ export default function Navbar() {
             </div>
 
             <Link
-              href="/travel-guide"
-              className={`transition-colors ${linkClass(pathname === "/travel-guide")}`}
+              href="/egypt-travel-guide"
+              className={`transition-colors ${linkClass(pathname === "/egypt-travel-guide")}`}
             >
               {t("travelGuide")}
             </Link>
@@ -333,10 +333,10 @@ export default function Navbar() {
               <nav aria-label="Mobile Navigation" className="divide-y divide-line/80">
                 {/* 01 Packages */}
                 <Link
-                  href="/packages"
+                  href="/egypt-tours-packages"
                   onClick={() => setMobileOpen(false)}
                   className={`flex items-center justify-between py-3.5 ${rowMotion("delay-[80ms]")} ${
-                    pathname === "/packages" ? "text-brand-600" : "text-ink"
+                    pathname === "/egypt-tours-packages" ? "text-brand-600" : "text-ink"
                   }`}
                 >
                   <div className="flex items-baseline gap-3">
@@ -348,10 +348,10 @@ export default function Navbar() {
 
                 {/* 02 Cruises */}
                 <Link
-                  href="/cruises"
+                  href="/luxury-nile-cruises"
                   onClick={() => setMobileOpen(false)}
                   className={`flex items-center justify-between py-3.5 ${rowMotion("delay-[140ms]")} ${
-                    pathname === "/cruises" ? "text-brand-600" : "text-ink"
+                    pathname === "/luxury-nile-cruises" ? "text-brand-600" : "text-ink"
                   }`}
                 >
                   <div className="flex items-baseline gap-3">
@@ -420,10 +420,10 @@ export default function Navbar() {
 
                 {/* 04 Multi-Day */}
                 <Link
-                  href="/multi-day"
+                  href="/multi-day-experience"
                   onClick={() => setMobileOpen(false)}
                   className={`flex items-center justify-between py-3.5 ${rowMotion("delay-[260ms]")} ${
-                    pathname === "/multi-day" ? "text-brand-600" : "text-ink"
+                    pathname === "/multi-day-experience" ? "text-brand-600" : "text-ink"
                   }`}
                 >
                   <div className="flex items-baseline gap-3">
@@ -464,9 +464,9 @@ export default function Navbar() {
                     <div className="overflow-hidden">
                       <div className="mt-1 flex flex-col gap-1.5 pb-2 ps-7">
                         {[
-                          ["/about/our-story", t("ourStory")],
-                          ["/about/why-travel-with-fadimar", t("whyFadimar")],
-                          ["/about/contact-us", t("contactUs")],
+                          ["/about-us/our-story", t("ourStory")],
+                          ["/about-us/why-travel-with-fadimar", t("whyFadimar")],
+                          ["/about-us/contact-us", t("contactUs")],
                         ].map(([href, label]) => (
                           <Link
                             key={href}
@@ -489,10 +489,10 @@ export default function Navbar() {
 
                 {/* 06 Travel Guide */}
                 <Link
-                  href="/travel-guide"
+                  href="/egypt-travel-guide"
                   onClick={() => setMobileOpen(false)}
                   className={`flex items-center justify-between py-3.5 ${rowMotion("delay-[380ms]")} ${
-                    pathname === "/travel-guide" ? "text-brand-600" : "text-ink"
+                    pathname === "/egypt-travel-guide" ? "text-brand-600" : "text-ink"
                   }`}
                 >
                   <div className="flex items-baseline gap-3">
@@ -511,7 +511,7 @@ export default function Navbar() {
               >
                 <span>concierge@fadimartours.com</span>
                 <Link
-                  href="/about/contact-us"
+                  href="/about-us/contact-us"
                   onClick={() => setMobileOpen(false)}
                   className="font-semibold text-brand-600 hover:text-brand-700"
                 >

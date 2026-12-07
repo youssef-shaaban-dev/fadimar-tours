@@ -158,7 +158,7 @@ export default function TravelStylesSection() {
 
               <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-5">
                 <Link
-                  href="/about/contact-us"
+                  href="/about-us/contact-us"
                   className="group inline-flex items-center gap-2 rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-brand-600"
                 >
                   <span>{t("cta")}</span>

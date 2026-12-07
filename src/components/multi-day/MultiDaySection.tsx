@@ -85,7 +85,7 @@ export default async function MultiDaySection() {
 
                   <div className="mt-auto pt-6">
                     <Link
-                      href="/about/contact-us"
+                      href="/about-us/contact-us"
                       className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-line bg-white px-4 py-2.5 text-xs font-semibold text-ink transition-all hover:border-brand-500 hover:bg-brand-500 hover:text-white"
                     >
                       <span>{t("exploreCta")}</span>

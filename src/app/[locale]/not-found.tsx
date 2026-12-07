@@ -8,10 +8,10 @@ export default function LocaleNotFound() {
   const tNav = useTranslations("Nav");
 
   const quickLinks = [
-    { href: "/packages", label: tNav("packages"), Icon: Compass },
-    { href: "/cruises", label: tNav("cruises"), Icon: Sailboat },
+    { href: "/egypt-tours-packages", label: tNav("packages"), Icon: Compass },
+    { href: "/luxury-nile-cruises", label: tNav("cruises"), Icon: Sailboat },
     { href: "/travel-styles", label: tNav("travelStyles"), Icon: Map },
-    { href: "/about/contact-us", label: tNav("contactUs"), Icon: Mail },
+    { href: "/about-us/contact-us", label: tNav("contactUs"), Icon: Mail },
   ];
 
   return (
@@ -70,7 +70,7 @@ export default function LocaleNotFound() {
               </Link>
 
               <Link
-                href="/packages"
+                href="/egypt-tours-packages"
                 className="group inline-flex items-center gap-2 rounded-full border border-line bg-sand/65 px-7 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-gold-400 hover:bg-sand"
               >
                 <span>{t("explorePackages")}</span>

@@ -40,14 +40,14 @@ export default async function CtaBanner({
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
             <Link
-              href="/about/contact-us"
+              href="/about-us/contact-us"
               className="group inline-flex items-center gap-2 rounded-full bg-brand-500 px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_24px_rgba(224,83,43,0.3)] transition-all hover:bg-brand-600"
             >
               <span>{tCommon("talkDesigner")}</span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" />
             </Link>
             <Link
-              href="/packages"
+              href="/egypt-tours-packages"
               className="inline-flex items-center gap-2 rounded-full border border-line bg-sand/60 px-7 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-gold-400 hover:bg-sand"
             >
               <span>{tCommon("explorePackages")}</span>

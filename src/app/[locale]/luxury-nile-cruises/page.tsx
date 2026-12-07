@@ -107,7 +107,7 @@ export default async function CruisesPage({
               </p>
               <div className="mt-7">
                 <Link
-                  href="/about/contact-us"
+                  href="/about-us/contact-us"
                   className="group inline-flex items-center gap-2 rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-600"
                 >
                   <span>{tCommon("customizeCta")}</span>

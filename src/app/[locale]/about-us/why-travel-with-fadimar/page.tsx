@@ -44,7 +44,7 @@ export default async function WhyFadimarPage({
         breadcrumbLabel={tPage("title")}
         parentBreadcrumb={{
           label: tAbout("storyBadge"),
-          href: "/about/our-story",
+          href: "/about-us/our-story",
         }}
       />
 

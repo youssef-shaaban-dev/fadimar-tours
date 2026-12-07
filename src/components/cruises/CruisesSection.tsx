@@ -118,7 +118,7 @@ export default function CruisesSection() {
                     {t(`items.${key}.price`)}
                   </span>
                   <Link
-                    href="/about/contact-us"
+                    href="/about-us/contact-us"
                     className="inline-flex items-center gap-1.5 rounded-full border border-ink/20 bg-white px-4 py-2 text-xs font-semibold text-ink transition-all hover:border-brand-500 hover:bg-brand-500 hover:text-white"
                   >
                     <span>{t("reserve")}</span>

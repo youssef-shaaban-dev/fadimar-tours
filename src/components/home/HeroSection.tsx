@@ -9,13 +9,13 @@ export default async function HeroSection() {
   const stripItems = [
     {
       key: "packages",
-      href: "/packages",
+      href: "/egypt-tours-packages",
       img: "/images/giza-pyramids.webp",
       label: t("strip.packages"),
     },
     {
       key: "cruises",
-      href: "/cruises",
+      href: "/luxury-nile-cruises",
       img: "/images/nile-cruise.webp",
       label: t("strip.cruises"),
     },
@@ -33,13 +33,13 @@ export default async function HeroSection() {
     },
     {
       key: "multiDay",
-      href: "/multi-day",
+      href: "/multi-day-experience",
       img: "/images/abu-simbel-facade.webp",
       label: t("strip.multiDay"),
     },
     {
       key: "guide",
-      href: "/travel-guide",
+      href: "/egypt-travel-guide",
       img: "/images/abu-simbel.webp",
       label: t("strip.guide"),
     },
@@ -95,7 +95,7 @@ export default async function HeroSection() {
         <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-4 text-center sm:px-6">
           <div className="flex w-full max-w-[270px] flex-col items-stretch gap-2.5 sm:inline-flex sm:w-auto sm:max-w-none sm:flex-row sm:items-center sm:gap-1.5 sm:rounded-full sm:border sm:border-gold-300/35 sm:bg-black/45 sm:p-1.5 sm:shadow-[0_20px_50px_rgba(0,0,0,0.45)] sm:backdrop-blur-md">
             <Link
-              href="/packages"
+              href="/egypt-tours-packages"
               className="group inline-flex items-center justify-center gap-2 rounded-full bg-cream px-6 py-2.5 text-sm font-semibold text-ink-900 shadow-[0_10px_28px_rgba(0,0,0,0.35)] transition-all duration-200 hover:bg-gold-300 sm:px-7 sm:py-3 sm:shadow-xs"
             >
               <span>{t("primaryCta")}</span>
@@ -108,7 +108,7 @@ export default async function HeroSection() {
             />
 
             <Link
-              href="/cruises"
+              href="/luxury-nile-cruises"
               className="group inline-flex items-center justify-center gap-2 rounded-full border border-gold-300/40 bg-black/50 px-6 py-2.5 text-sm font-medium text-cream/95 backdrop-blur-md transition-all duration-200 hover:bg-white/10 hover:text-gold-300 sm:border-0 sm:bg-transparent sm:px-7 sm:py-3 sm:backdrop-blur-none"
             >
               <Sailboat className="h-4 w-4 text-gold-300 transition-transform duration-300 group-hover:-translate-y-0.5" />

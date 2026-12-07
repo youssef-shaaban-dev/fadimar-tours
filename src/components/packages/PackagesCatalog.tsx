@@ -142,7 +142,7 @@ export default function PackagesCatalog() {
                       </div>
 
                       <Link
-                        href="/about/contact-us"
+                        href="/about-us/contact-us"
                         className="inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-2 text-xs font-semibold text-cream transition-colors hover:bg-brand-500"
                       >
                         <span>{tBase("inquire")}</span>
