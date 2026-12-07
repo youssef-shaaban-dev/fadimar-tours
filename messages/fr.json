@@ -1,0 +1,521 @@
+{
+  "Metadata": {
+    "title": "Fadimar Tours — Voyages Privés de Luxe en Égypte & Croisières sur le Nil",
+    "description": "Circuits privés sur mesure en Égypte, croisières de luxe sur le Nil, dahabiyas intimistes et styles de voyage accompagnés par des égyptologues."
+  },
+  "Nav": {
+    "packages": "Circuits en Égypte",
+    "cruises": "Croisières sur le Nil",
+    "travelStyles": "Styles de Voyage",
+    "privateTours": "Voyages Privés",
+    "seniorTours": "Voyages Seniors",
+    "soloTours": "Voyages Solo Privés",
+    "honeymoonTours": "Lune de Miel",
+    "multiDay": "Séjours Multi-Jours",
+    "aboutUs": "À Propos",
+    "ourStory": "Notre Histoire",
+    "whyFadimar": "Pourquoi Fadimar",
+    "contactUs": "Nous Contacter",
+    "travelGuide": "Guide de Voyage",
+    "switchLang": "English",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "Hero": {
+    "eyebrow": "Voyages d'Exception en Égypte • Conçus au Caire",
+    "title": "Découvrez l'Égypte en Toute Sérénité",
+    "subtitle": "De l'accès matinal privé devant les Grandes Pyramides aux dahabiyas éclairées aux lanternes près d'Assouan, chaque itinéraire s'adapte à votre rythme avec nos égyptologues.",
+    "primaryCta": "Explorer les Circuits",
+    "secondaryCta": "Croisières sur le Nil",
+    "strip": {
+      "packages": "Circuits Égypte",
+      "cruises": "Croisières Nil",
+      "private": "Voyages Privés",
+      "senior": "Voyages Seniors",
+      "solo": "Solo Privé",
+      "honeymoon": "Lune de Miel",
+      "multiDay": "Multi-Jours",
+      "guide": "Guide Égypte"
+    },
+    "trust": {
+      "experts": "Égyptologues Diplômés",
+      "private": "Chauffeurs Privés 100 % Dédiés",
+      "concierge": "Conciergerie Locale 24h/24",
+      "transparent": "Tarification Claire Sur Mesure"
+    }
+  },
+  "Packages": {
+    "eyebrow": "Collection Signature",
+    "title": "Circuits en Égypte",
+    "subtitle": "Des itinéraires privés d'exception alliant sites millénaires, adresses 5 étoiles au bord du Nil et vols intérieurs sans effort.",
+    "from": "À partir de",
+    "perGuest": "/ pers.",
+    "inquire": "Demander le Programme",
+    "items": {
+      "imperial": {
+        "tag": "Le Caire & Gizeh",
+        "duration": "5 Jours • Privé",
+        "title": "Le Caire Impérial, Plateau de Gizeh & Grand Musée Égyptien",
+        "desc": "Accès matinal paisible face au Grand Sphinx, galeries choisies du Grand Musée Égyptien et suites avec vue sur le Nil.",
+        "price": "1 450 $",
+        "highlights": ["Égyptologue Privé", "Galeries GEM VIP", "Hôtel 5★ Vue Nil"]
+      },
+      "pharaohs": {
+        "tag": "Le Caire • Louxor • Assouan",
+        "duration": "8 Jours • Luxe",
+        "title": "Pharaons & Temples : Pyramides, Karnak & Abou Simbel",
+        "desc": "Reliez aisément Le Caire à la Haute-Égypte par avion avec visites de Karnak à l'heure dorée et d'Abou Simbel à l'aube.",
+        "price": "2 690 $",
+        "highlights": ["Vols Intérieurs Inclus", "Abou Simbel Inclus", "Hôtels Boutique"]
+      },
+      "redsea": {
+        "tag": "Nil & Mer Rouge",
+        "duration": "10 Jours • Signature",
+        "title": "Trésors de Louxor & Sanctuaire Corallien en Mer Rouge",
+        "desc": "Équilibrez l'exploration de la Vallée des Rois avec quatre nuits de pure détente face aux eaux turquoise de la Mer Rouge.",
+        "price": "3 180 $",
+        "highlights": ["Vallée des Rois", "Journée Yacht Privé", "Tous Transferts Privés"]
+      }
+    }
+  },
+  "Cruises": {
+    "eyebrow": "Navigation en Haute-Égypte",
+    "title": "Croisières de Luxe sur le Nil",
+    "subtitle": "Naviguez entre Louxor et Assouan à bord de dahabiyas intimistes en bois ou de bateaux 5 étoiles avec table raffinée et escales privées.",
+    "tabs": {
+      "all": "Tous les Bateaux",
+      "cruiser": "Croisières 5★",
+      "dahabiya": "Dahabiyas Privées"
+    },
+    "routeLabel": "Itinéraire",
+    "cabinsLabel": "Suites",
+    "reserve": "Voir les Départs",
+    "items": {
+      "zahra": {
+        "type": "cruiser",
+        "badge": "Navire Amiral 5★",
+        "title": "Croisière Panoramique Royal Nile",
+        "route": "Louxor ↔ Assouan • 4 ou 7 Nuits",
+        "cabins": "27 Suites Panoramiques",
+        "desc": "Baies vitrées sur le Nil, piscine sur le pont supérieur, spa holistique et visites privées à Kôm Ombo et Edfou.",
+        "price": "2 150 $"
+      },
+      "dahabiya": {
+        "type": "dahabiya",
+        "badge": "Voilier Intimiste",
+        "title": "La Dahabiya Voile d'Or",
+        "route": "Esna → Assouan • 5 Nuits",
+        "cabins": "8 Cabines Artisanales",
+        "desc": "Sérénité à la voile vers des îles préservées du Nil, dîners aux lanternes sur la berge et cuisine de chef privé.",
+        "price": "2 890 $"
+      },
+      "horizon": {
+        "type": "cruiser",
+        "badge": "Sanctuaire Grand Luxe",
+        "title": "Navire Sanctuaire Souverain",
+        "route": "Assouan → Louxor • 4 Nuits",
+        "cabins": "18 Suites avec Balcon",
+        "desc": "Service de majordome, navigation en felouque au coucher du soleil autour d'Éléphantine et visites matinales au calme.",
+        "price": "2 480 $"
+      }
+    }
+  },
+  "TravelStyles": {
+    "eyebrow": "Conçu Pour Vous",
+    "title": "Styles de Voyage",
+    "subtitle": "Chaque voyageur découvre l'Égypte à sa manière. Sélectionnez un style pour découvrir comment Fadimar adapte le rythme et l'accueil.",
+    "includedTitle": "Privilèges Inclus",
+    "cta": "Créer ce Voyage",
+    "styles": {
+      "private": {
+        "label": "Voyages Privés",
+        "badge": "100 % Sur Mesure",
+        "headline": "Des Voyages Privés Façonnés Exclusivement Pour Vous",
+        "desc": "Explorez à votre propre rythme avec un véhicule climatisé haut de gamme, un chauffeur dédié et un égyptologue attentif à vos envies.",
+        "pace": "Rythme Quotidien Souple",
+        "stay": "Palaces & Hôtels 5★ Choisis",
+        "inclusions": [
+          "Horaires matinaux privilégiés avant l'affluence",
+          "Accueil dédié au Caire, à Louxor et à Assouan",
+          "Tables gastronomiques face au Nil et adresses authentiques",
+          "Accueil VIP et coupe-file dès l'arrivée à l'aéroport"
+        ]
+      },
+      "senior": {
+        "label": "Voyages Seniors",
+        "badge": "Confort Prioritaire",
+        "headline": "Voyages Seniors en Égypte Alliant Douceur & Sérénité",
+        "desc": "Itinéraires pensés pour limiter la marche, bateaux 5 étoiles avec ascenseurs, départs sans précipitation et assistance attentionnée sur chaque site.",
+        "pace": "Doux & Sans Précipitation",
+        "stay": "Suites Accessibles & Vue Nil",
+        "inclusions": [
+          "Dépose en véhicule au plus près des entrées des temples",
+          "Pauses ombragées, serviettes fraîches et rafraîchissements",
+          "Séjours prolongés sans changements fréquents d'hôtel",
+          "Conciergerie 24h/24 et coordination médicale prioritaire"
+        ]
+      },
+      "solo": {
+        "label": "Voyages Solo Privés",
+        "badge": "Sûr & Enrichissant",
+        "headline": "Voyages Solo Privés avec un Accompagnement de Confiance",
+        "desc": "Découvrez l'Égypte en solo sans compromis sur la sécurité ni le raffinement, accompagné d'un guide dédié et d'un suivi de porte à porte.",
+        "pace": "Découverte Personnelle",
+        "stay": "Hôtels Boutique & Cabines Calmes",
+        "inclusions": [
+          "Même équipe égyptologue et chauffeur tout au long du séjour",
+          "Hôtels boutique reconnus pour leur hospitalité et leur sûreté",
+          "Pauses photo flexibles, ateliers d'artisans et instants thé",
+          "Ligne WhatsApp directe disponible à toute heure"
+        ]
+      },
+      "honeymoon": {
+        "label": "Lune de Miel",
+        "badge": "Romance sur le Nil",
+        "headline": "Voyages de Noces dans la Magie Dorée du Nil",
+        "desc": "Célébrez votre union entre croisières en felouque à Assouan, dîners aux chandelles face au Nil, montgolfière à Louxor et villas en Mer Rouge.",
+        "pace": "Romantique & Intimiste",
+        "stay": "Villas Piscine Privée & Suites Balcon",
+        "inclusions": [
+          "Dîner privé aux chandelles face à Philae ou aux îles d'Assouan",
+          "Rituels spa en duo et accueil floral en suite",
+          "Vol en montgolfière au lever du soleil sur Louxor",
+          "Séance photo privée offerte à l'heure dorée"
+        ]
+      }
+    }
+  },
+  "MultiDay": {
+    "eyebrow": "Grandes Expéditions",
+    "title": "Séjours Multi-Jours",
+    "subtitle": "Des parcours fluides reliant Le Caire, la Haute-Égypte, le lac Nasser et la Mer Rouge en un seul récit harmonieux.",
+    "daysLabel": "Jours",
+    "exploreCta": "Découvrir l'Itinéraire",
+    "items": {
+      "classic7": {
+        "days": "7",
+        "tag": "Le Caire • Assouan • Louxor",
+        "title": "Anthologie Vallée du Nil & Pyramides en 7 Jours",
+        "desc": "L'essentiel égyptien : plateau de Gizeh, trois nuits de croisière sur le Nil et tombeaux peints de Thèbes.",
+        "route": ["Jours 1–2 : Gizeh & GEM", "Jours 3–5 : Croisière Nil", "Jours 6–7 : Louxor & Le Caire"]
+      },
+      "grand10": {
+        "days": "10",
+        "tag": "Le Caire • Dahabiya • Abou Simbel",
+        "title": "10 Jours Héritage Royal & Dahabiya Privée",
+        "desc": "Allie les mosquées historiques du Caire à cinq nuits paisibles en dahabiya boutique et à l'aube sur Abou Simbel.",
+        "route": ["Jours 1–3 : Caire Historique", "Jours 4–8 : Esna à Assouan", "Jours 9–10 : Abou Simbel"]
+      },
+      "odyssey14": {
+        "days": "14",
+        "tag": "Égypte Complète",
+        "title": "Grande Odyssée 14 Jours : Antiquités, Nil & Mer Rouge",
+        "desc": "Notre grand voyage signature du Caire et Saqqarah jusqu'à Louxor et Assouan, achevé par quatre jours en Mer Rouge.",
+        "route": ["Jours 1–4 : Le Caire & Saqqarah", "Jours 5–9 : Louxor & Assouan", "Jours 10–14 : Mer Rouge"]
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "À Propos",
+    "storyBadge": "Notre Histoire",
+    "title": "Nés au Caire, Guidés par l'Art de Recevoir",
+    "storyP1": "Fadimar Tours a été fondée au Caire avec une conviction simple : remplacer les circuits pressés en autocar par des voyages privés, sereins et profondément humains.",
+    "storyP2": "Chaque itinéraire est repéré et affiné sur le terrain par notre équipe locale — du choix de la lumière matinale à Karnak jusqu'à la sélection des meilleurs capitaines du Nil.",
+    "whyTitle": "Pourquoi Voyager Avec Fadimar",
+    "pillars": {
+      "egyptologists": {
+        "title": "Égyptologues Érudits",
+        "desc": "Des historiens diplômés qui donnent vie aux hiéroglyphes et à la culture égyptienne contemporaine."
+      },
+      "logistics": {
+        "title": "Logistique de Porte à Porte",
+        "desc": "Accueil en piste ou terminal, berlines privées récentes et transparence totale sans frais cachés."
+      },
+      "stays": {
+        "title": "Adresses Inspectées",
+        "desc": "Palaces historiques, dahabiyas de charme et suites calmes avec vue sur le Nil vérifiés par nos soins."
+      },
+      "concierge": {
+        "title": "Conciergerie Humaine 24/7",
+        "desc": "Un lien direct avec notre bureau du Caire pour ajuster un horaire ou exaucer une envie à tout moment."
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "Nous Contacter",
+    "title": "Imaginez Votre Voyage Sur Mesure en Égypte",
+    "subtitle": "Partagez vos dates souhaitées et votre style de voyage. Nos conseillers au Caire vous répondent sous 4 heures ouvrées avec une proposition personnalisée.",
+    "location": "Le Caire & Louxor, Égypte",
+    "hours": "Conciergerie Quotidienne • 08h00 – 23h00 EET",
+    "emailLabel": "concierge@fadimartours.com",
+    "phoneLabel": "+20 2 2735 8400",
+    "form": {
+      "name": "Nom Complet",
+      "namePlaceholder": "ex. Camille Laurent",
+      "email": "Adresse E-mail",
+      "emailPlaceholder": "vous@domaine.com",
+      "style": "Style de Voyage Souhaité",
+      "guests": "Voyageurs & Durée",
+      "guestsPlaceholder": "ex. 2 voyageurs • 8 jours en novembre",
+      "notes": "Vos Envies & Moments Rêvés",
+      "notesPlaceholder": "Précisez si vous souhaitez une dahabiya privée, Abou Simbel, un rythme senior doux ou une lune de miel...",
+      "submit": "Envoyer ma Demande Privée",
+      "successTitle": "Merci — Votre Demande Est Entre les Mains de Nos Conseillers",
+      "successBody": "Nous avons bien reçu vos préférences et préparons votre itinéraire personnalisé en Égypte.",
+      "reset": "Envoyer une Autre Demande"
+    }
+  },
+  "Guide": {
+    "eyebrow": "Carnets & Conseils",
+    "title": "Guide de Voyage en Égypte",
+    "subtitle": "Conseils pratiques, choix de saison et usages locaux rédigés par nos guides pour voyager l'esprit serein.",
+    "readMore": "Lire le Guide",
+    "close": "Fermer",
+    "minRead": "min de lecture",
+    "articles": {
+      "season": {
+        "tag": "Planification",
+        "readTime": "4",
+        "title": "Quand Partir en Égypte : Les Mois Dorés d'Octobre à Avril",
+        "excerpt": "L'évolution des températures entre Le Caire, Louxor, Assouan et la Mer Rouge, et les semaines les plus paisibles.",
+        "body": [
+          "D'octobre à avril, les températures diurnes à Louxor et Assouan oscillent agréablement entre 22 °C et 28 °C, idéales pour visiter les temples et profiter du pont des bateaux.",
+          "Pour une lumière dorée incomparable avec moins d'affluence qu'à la fin décembre, privilégiez fin octobre, novembre ou le mois de février.",
+          "En été, Fadimar organise des visites aux premières lueurs de l'aube suivies d'après-midis reposants au bord du Nil ou en Mer Rouge."
+        ]
+      },
+      "dahabiya": {
+        "tag": "Navigation Nil",
+        "readTime": "5",
+        "title": "Croisière 5★ ou Dahabiya Privée : Quel Navire Choisir ?",
+        "excerpt": "Comparer les bateaux panoramiques 5 étoiles et les voiliers intimistes de 8 cabines entre Esna et Assouan.",
+        "body": [
+          "Les bateaux 5 étoiles séduisent par leurs prestations complètes : piscines panoramiques, spas, ascenseurs et rotations classiques de 4 ou 7 nuits entre Louxor et Assouan.",
+          "À l'inverse, la dahabiya traditionnelle glisse silencieusement à la voile et accoste sur des îles et carrières antiques inaccessibles aux grands navires.",
+          "Dans les deux cas, votre égyptologue Fadimar vous accompagne à terre pour des visites privées et approfondies."
+        ]
+      },
+      "etiquette": {
+        "tag": "Culture & Confort",
+        "readTime": "3",
+        "title": "Valise, Tenue & Usages Culturels en Égypte",
+        "excerpt": "Matières respirantes, règles photo dans les tombeaux et gestion sereine des pourboires expliqués simplement.",
+        "body": [
+          "Privilégiez le lin et le coton légers en journée, accompagnés d'un châle ou d'une veste légère pour les soirées fraîches sur le Nil entre novembre et mars.",
+          "Lors de la visite des mosquées historiques, une tenue couvrant épaules et genoux est appréciée ; foulards et surchaussures sont fournis sur place si besoin.",
+          "Avec les circuits privés Fadimar, les pourboires habituels et droits d'entrée peuvent être inclus à l'avance pour un confort absolu."
+        ]
+      }
+    }
+  },
+  "Footer": {
+    "tagline": "Des voyages privés et apaisés au cœur des merveilles éternelles de l'Égypte — du Caire et Gizeh jusqu'à Louxor, Assouan et la Mer Rouge.",
+    "colExplore": "Expériences",
+    "colStyles": "Styles de Voyage",
+    "colCompany": "Maison & Guide",
+    "rights": "Fadimar Tours. Tous droits réservés.",
+    "crafted": "Imaginé au Caire pour les voyageurs exigeants."
+  },
+  "Pages": {
+    "Common": {
+      "home": "Accueil",
+      "customizeCta": "Personnaliser ce Voyage",
+      "explorePackages": "Voir Tous les Circuits",
+      "talkDesigner": "Parler à un Conseiller",
+      "alwaysIncluded": "Inclus dans Chaque Voyage Fadimar"
+    },
+    "Packages": {
+      "eyebrow": "Voyages Privés Sur Mesure",
+      "title": "Circuits en Égypte",
+      "subtitle": "Des programmes privés ciselés associant monuments légendaires, sanctuaires 5 étoiles sur le Nil et vols intérieurs fluides.",
+      "filters": {
+        "all": "Tous les Circuits",
+        "classic": "Le Caire & Classiques",
+        "nile": "Nil & Mer Rouge",
+        "oasis": "Côte & Sud"
+      },
+      "extra": {
+        "alexandria": {
+          "category": "oasis",
+          "tag": "Le Caire & Alexandrie",
+          "duration": "6 Jours • Privé",
+          "title": "Héritage Méditerranéen : Le Caire, Gizeh & Alexandrie",
+          "desc": "Associez le plateau de Gizeh à la Bibliotheca Alexandrina, aux catacombes romaines et aux tables face à la Méditerranée.",
+          "price": "1 680 $",
+          "highlights": ["Chauffeur Privé", "Visite Bibliotheca", "Hôtel 5★ Bord de Mer"]
+        },
+        "abusimbel": {
+          "category": "classic",
+          "tag": "Assouan & Abou Simbel",
+          "duration": "6 Jours • Luxe",
+          "title": "Majesté Nubienne : Île de Philae, Assouan & Abou Simbel",
+          "desc": "Ressourcez-vous près des cataractes granitiques d'Assouan avec vol matinal vers les temples rupestres de Ramsès II.",
+          "price": "2 240 $",
+          "highlights": ["Vols Abou Simbel", "Village Nubien", "Felouque Privée"]
+        },
+        "grandnile": {
+          "category": "nile",
+          "tag": "Le Caire • Nil • Hurghada",
+          "duration": "12 Jours • Signature",
+          "title": "Grand Nil & Retraite Corallienne en Mer Rouge",
+          "desc": "Sept nuits entre Le Caire et la navigation de Louxor à Assouan, suivies de quatre journées calmes face aux récifs.",
+          "price": "3 490 $",
+          "highlights": ["Croisière Nil 5★", "Suite Mer Rouge", "Accueil VIP Aéroport"]
+        }
+      },
+      "guarantees": {
+        "guides": {
+          "title": "Égyptologue Dédié",
+          "desc": "Un historien agréé accompagne votre groupe privé dans chaque temple, musée et tombeau."
+        },
+        "flights": {
+          "title": "Vols Intérieurs Fluides",
+          "desc": "Liaisons matinales choisies entre Le Caire, Louxor, Assouan et la Mer Rouge avec transferts VIP."
+        },
+        "tickets": {
+          "title": "Billets Pré-Réservés",
+          "desc": "Tous les accès aux monuments et créneaux musées sont réservés d'avance pour éviter toute file d'attente."
+        },
+        "flexibility": {
+          "title": "Rythme Quotidien Privé",
+          "desc": "Partez tôt pour la lumière du lever du soleil ou prolongez le petit-déjeuner selon vos envies."
+        }
+      }
+    },
+    "Cruises": {
+      "eyebrow": "Navigation en Haute-Égypte",
+      "title": "Croisières de Luxe sur le Nil",
+      "subtitle": "Naviguez entre Louxor et Assouan sur nos navires amiraux 5 étoiles ou nos dahabiyas privées de 8 cabines.",
+      "routeTitle": "L'Itinéraire Classique en Haute-Égypte",
+      "routeSubtitle": "Chaque escale entre Louxor et Assouan révèle un sanctuaire millénaire abordé à l'heure la plus paisible.",
+      "stops": [
+        { "city": "Louxor", "detail": "Embarquement • Karnak, Temple de Louxor & Vallée des Rois" },
+        { "city": "Écluse d'Esna", "detail": "Passage panoramique sur le pont soleil avec thé de l'après-midi" },
+        { "city": "Edfou", "detail": "Arrivée à l'aube au temple d'Horus remarquablement préservé" },
+        { "city": "Kôm Ombo", "detail": "Temple double de Sobek et Haroëris illuminé au crépuscule" },
+        { "city": "Assouan", "detail": "Île de Philae, carrières de granit & felouque au coucher du soleil" }
+      ],
+      "charterEyebrow": "Expérience Exclusive",
+      "charterTitle": "Affrètement Privé de Dahabiya & Table de Chef sur le Nil",
+      "charterBody": "Pour les familles, voyages de noces et petits groupes, Fadimar organise la privatisation complète d'une dahabiya avec mouillages choisis, dîners sur berge et menus sur mesure."
+    },
+    "TravelStyles": {
+      "eyebrow": "Styles de Voyage Sur Mesure",
+      "title": "Styles de Voyage",
+      "subtitle": "Choisissez le rythme qui correspond à votre façon d'explorer — de la douceur senior à la romance sur le Nil.",
+      "otherStyles": "Découvrir d'Autres Styles",
+      "sampleEyebrow": "Aperçu du Rythme",
+      "sampleTitle": "Une Esquisse de ce Style de Voyage",
+      "viewStyle": "Explorer ce Style",
+      "samples": {
+        "private": [
+          { "day": "01", "title": "Accueil VIP au Caire & Vue sur le Nil", "desc": "Passage prioritaire à l'aéroport suivi d'un transfert privé vers votre adresse face au Nil." },
+          { "day": "02", "title": "Aube à Gizeh & Grand Musée Égyptien", "desc": "Devancez les autocars devant le Sphinx avant une visite guidée du Grand Musée." },
+          { "day": "03", "title": "Rive Ouest de Louxor & Karnak au Soir", "desc": "Vol intérieur court, Vallée des Rois et colonnes de Karnak baignées d'or." },
+          { "day": "04", "title": "Île de Philae & Croisière en Felouque", "desc": "Traversée en bateau privé vers Philae et voile apaisée autour d'Éléphantine." }
+        ],
+        "senior": [
+          { "day": "01", "title": "Accueil Serein & Suite Facile d'Accès", "desc": "Prise en charge complète des bagages et chambres proches des ascenseurs." },
+          { "day": "02", "title": "Pyramides à Rythme Doux & Pauses Fraîcheur", "desc": "Accès véhicule au plus près, pavillons ombragés et pauses rafraîchissantes." },
+          { "day": "03", "title": "Bateau 5★ avec Ascenseurs sur le Nil", "desc": "Défaites vos valises une seule fois pour 4 nuits tout en glissant d'un temple à l'autre." },
+          { "day": "04", "title": "Jardin Botanique & Thé Historique", "desc": "Balade fluviale paisible et thé servi sur une terrasse mythique d'Assouan." }
+        ],
+        "solo": [
+          { "day": "01", "title": "Hôte de Confiance & Hôtel Boutique", "desc": "Accueil chaleureux par votre conseiller local et installation dans un quartier calme." },
+          { "day": "02", "title": "Découverte en Tête-à-Tête avec Égyptologue", "desc": "Échangez librement avec votre guide et profitez de pauses photo ou café à votre gré." },
+          { "day": "03", "title": "Cabine Intimiste en Dahabiya", "desc": "Naviguez en petit comité choisi avec espaces calmes dédiés à la lecture." },
+          { "day": "04", "title": "Ateliers d'Artisans & Voile au Crépuscule", "desc": "Rencontres avec les artisans d'albâtre et navigation dorée à Assouan." }
+        ],
+        "honeymoon": [
+          { "day": "01", "title": "Suite Romantique & Dîner Panoramique", "desc": "Accueil fleuri face au Nil et menu dégustation aux chandelles sous les étoiles du Caire." },
+          { "day": "02", "title": "Aube devant le Sphinx & Spa en Duo", "desc": "Clichés intimes au petit matin suivis de soins orientaux aux huiles précieuses." },
+          { "day": "03", "title": "Montgolfière à Louxor & Suite Balcon", "desc": "Survolez les temples thébains au lever du jour avant d'embarquer en suite privée." },
+          { "day": "04", "title": "Dîner aux Lanternes & Villa Mer Rouge", "desc": "Soirée privée sur les rives d'Assouan puis farniente devant les eaux turquoise." }
+        ]
+      }
+    },
+    "MultiDay": {
+      "eyebrow": "Grandes Expéditions",
+      "title": "Séjours Multi-Jours",
+      "subtitle": "Itinéraires complets combinant Le Caire, la Haute-Égypte, Abou Simbel et la Mer Rouge sans aucune contrainte logistique.",
+      "logisticsEyebrow": "Exécution Sans Couture",
+      "logisticsTitle": "Comment Vos Longs Séjours Restent Fluides",
+      "logisticsItems": [
+        { "title": "Vols Synchronisés", "desc": "Des vols directs matinaux qui suppriment les trajets de nuit et optimisent la lumière sur les sites." },
+        { "title": "Conciergerie Bagages", "desc": "Vos valises sont étiquetées et acheminées directement dans chaque suite ou cabine." },
+        { "title": "Cadence Équilibrée", "desc": "Chaque matinée archéologique s'accompagne d'un après-midi paisible au bord de l'eau." }
+      ]
+    },
+    "OurStory": {
+      "eyebrow": "À Propos • Notre Histoire",
+      "title": "Ancrés au Caire, Dédiés au Voyage d'Exception",
+      "subtitle": "Comment Fadimar Tours est née d'une passion familiale pour l'égyptologie et l'hospitalité sincère.",
+      "milestonesTitle": "Les Grandes Étapes",
+      "milestones": [
+        { "year": "2014", "title": "Fondation au Caire", "desc": "Création par des spécialistes locaux attachés aux voyages culturels privés et érudits." },
+        { "year": "2018", "title": "Haute-Égypte & Dahabiyas", "desc": "Ouverture d'équipes dédiées à Louxor et Assouan et partenariats avec des voiliers de charme." },
+        { "year": "2022", "title": "Chartes Confort Senior & Solo", "desc": "Lancement de protocoles dédiés au rythme doux, à l'accessibilité et aux voyageurs solo." },
+        { "year": "2026", "title": "Conciergerie Digitale Sur Mesure", "desc": "Création d'itinéraires personnalisés en 4 heures depuis Le Caire pour les voyageurs du monde entier." }
+      ],
+      "valuesTitle": "Nos Valeurs Fondamentales",
+      "values": [
+        { "title": "Respect du Patrimoine", "desc": "Collaboration étroite avec les communautés locales, capitaines engagés et historiens agréés." },
+        { "title": "Authenticité Apaisée", "desc": "Nous croyons que l'Égypte se révèle dans le silence de l'aube, loin de la cohue." },
+        { "title": "Chaleur Humaine", "desc": "Nos hôtes arrivent comme voyageurs et repartent avec de véritables amis à travers l'Égypte." }
+      ]
+    },
+    "WhyFadimar": {
+      "eyebrow": "À Propos • Nos Engagements",
+      "title": "Pourquoi Voyager Avec Fadimar",
+      "subtitle": "Six engagements concrets qui distinguent un voyage privé Fadimar des circuits de groupe standardisés.",
+      "compareTitle": "Le Standard Privé Fadimar face aux Circuits Collectifs",
+      "compareFadimar": "Standard Privé Fadimar",
+      "compareGroup": "Circuits Collectifs Classiques",
+      "rows": [
+        { "topic": "Taille du Groupe & Véhicule", "fadimar": "100 % privé pour vous en véhicule récent avec chauffeur dédié", "group": "25 à 45 inconnus partageant un autocar à horaires figés" },
+        { "topic": "Horaires de Départ", "fadimar": "Adaptés au lever du soleil ou aux matinées tranquilles selon vos envies", "group": "Rendez-vous imposé dès 05h30 dans le hall" },
+        { "topic": "Arrêts Commerciaux", "fadimar": "Zéro visite imposée d'ateliers ou de bazars à commission", "group": "Arrêts obligatoires dans des boutiques partenaires" },
+        { "topic": "Transparence Tarifaire", "fadimar": "Devis détaillé incluant entrées des sites et vols intérieurs", "group": "Prix d'appel bas suivi de nombreux suppléments sur place" }
+      ]
+    },
+    "Contact": {
+      "eyebrow": "À Propos • Nous Contacter",
+      "title": "Échangez Avec Nos Créateurs de Voyages au Caire",
+      "subtitle": "Que vos dates soient arrêtées ou encore à l'état d'esquisse, nos spécialistes vous conseillent avec plaisir.",
+      "processEyebrow": "De l'Envie au Départ",
+      "processTitle": "Votre Programme Sur Mesure en 3 Étapes",
+      "steps": [
+        { "step": "01", "title": "Partagez Votre Rythme", "desc": "Indiquez vos dates, le nombre de participants et le style souhaité, même à grands traits." },
+        { "step": "02", "title": "Proposition sous 4 Heures", "desc": "Recevez un itinéraire détaillé, des hôtels et navires vérifiés et un tarif tout compris." },
+        { "step": "03", "title": "Ajustements & Accueil VIP", "desc": "Nous affinons chaque détail ensemble avant de vous accueillir dès votre arrivée au Caire." }
+      ]
+    },
+    "TravelGuide": {
+      "eyebrow": "Carnets & Conseils",
+      "title": "Guide de Voyage en Égypte",
+      "subtitle": "Conseils de terrain sur les saisons, les croisières sur le Nil, la photo et les usages culturels.",
+      "filterAll": "Tous les Guides",
+      "factsEyebrow": "En un Coup d'Œil",
+      "factsTitle": "Informations Pratiques Essentielles",
+      "facts": [
+        { "label": "Monnaie", "value": "Livre égyptienne (EGP) • Cartes acceptées dans les hôtels 5★" },
+        { "label": "Visa d'Entrée", "value": "Visa à l'arrivée ou e-Visa officiel pour la majorité des passeports" },
+        { "label": "Meilleure Saison", "value": "Octobre – Avril (journées ensoleillées de 20 °C à 28 °C)" },
+        { "label": "Électricité", "value": "220V / 50Hz • Prises européennes à deux broches (Type C / F)" }
+      ],
+      "extra": {
+        "photography": {
+          "tag": "Culture & Confort",
+          "readTime": "4",
+          "title": "Photo dans les Temples & Musées : Lumière et Préservation",
+          "excerpt": "Où photographier librement au smartphone, pourquoi le flash est interdit dans les tombes et nos conseils d'aube.",
+          "body": [
+            "À Gizeh, Karnak et Philae, les photos personnelles au smartphone ou hybride sont librement autorisées sans supplément.",
+            "À l'intérieur des tombeaux peints de la Vallée des Rois et des salles royales, le flash reste strictement interdit afin de préserver les pigments millénaires.",
+            "Votre égyptologue Fadimar connaît les meilleurs angles matinaux et cours silencieuses pour immortaliser chaque instant."
+          ]
+        }
+      }
+    }
+  }
+}

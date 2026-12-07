@@ -45,7 +45,7 @@
   --color-leaf-500: #4fa07c;
 
   --font-sans: var(--font-jost), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: var(--font-fraunces), var(--font-amiri), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
   --font-caps: var(--font-cinzel), "Trajan Pro", Georgia, serif;
 }
 
@@ -53,22 +53,6 @@ html {
   scroll-behavior: smooth;
   background-color: var(--color-cream);
   color: var(--color-ink);
-}
-
-html[dir="rtl"] {
-  --font-sans: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
-  --font-display: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
-  --font-caps: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
-}
-
-html[dir="rtl"] .hero-pharaoh h1,
-html[dir="rtl"] .font-amiri-display {
-  font-family: var(--font-amiri), Georgia, serif;
-}
-
-html[dir="rtl"] .font-caps {
-  letter-spacing: 0;
-  text-transform: none;
 }
 
 body {

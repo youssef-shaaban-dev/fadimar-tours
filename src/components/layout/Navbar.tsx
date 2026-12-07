@@ -11,7 +11,7 @@ export default function Navbar() {
   const t = useTranslations("Nav");
   const locale = useLocale();
   const pathname = usePathname();
-  const nextLocale = locale === "ar" ? "en" : "ar";
+  const nextLocale = locale === "fr" ? "en" : "fr";
 
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);

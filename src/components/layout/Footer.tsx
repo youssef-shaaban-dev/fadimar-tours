@@ -11,7 +11,7 @@ export default function Footer() {
   const tNav = useTranslations("Nav");
   const locale = useLocale();
   const pathname = usePathname();
-  const nextLocale = locale === "ar" ? "en" : "ar";
+  const nextLocale = locale === "fr" ? "en" : "fr";
 
   return (
     <footer className="border-t border-line bg-cream text-ink">

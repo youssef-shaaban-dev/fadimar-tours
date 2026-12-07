@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Amiri, Cairo, Cinzel, Fraunces, Jost } from "next/font/google";
+import { Cinzel, Fraunces, Jost } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -24,19 +24,6 @@ const cinzel = Cinzel({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   variable: "--font-cinzel",
-  display: "swap",
-});
-
-const cairo = Cairo({
-  subsets: ["arabic", "latin"],
-  variable: "--font-cairo",
-  display: "swap",
-});
-
-const amiri = Amiri({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "700"],
-  variable: "--font-amiri",
   display: "swap",
 });
 
@@ -80,13 +67,12 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
-  const dir = locale === "ar" ? "rtl" : "ltr";
 
   return (
     <html
       lang={locale}
-      dir={dir}
-      className={`${jost.variable} ${fraunces.variable} ${cinzel.variable} ${cairo.variable} ${amiri.variable} antialiased`}
+      dir="ltr"
+      className={`${jost.variable} ${fraunces.variable} ${cinzel.variable} antialiased`}
     >
       <body className="min-h-screen flex flex-col bg-cream text-ink selection:bg-gold-300/40 selection:text-ink-900">
         <NextIntlClientProvider messages={messages}>
