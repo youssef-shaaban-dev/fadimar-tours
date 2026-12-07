@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import { ArrowRight, Check, Compass, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Check, Sailboat, ShieldCheck, Sparkles } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 
 export default async function HeroSection() {
@@ -55,7 +55,7 @@ export default async function HeroSection() {
   return (
     <div id="top" className="relative">
       {/* Full-bleed Atmospheric Hero */}
-      <section className="hero-pharaoh relative flex min-h-[600px] flex-col justify-between overflow-hidden pt-28 pb-20 sm:min-h-[650px] sm:pt-36 sm:pb-24">
+      <section className="hero-pharaoh relative flex min-h-[640px] flex-col justify-between overflow-hidden pt-20 pb-16 sm:min-h-[750px] sm:pt-[76px] sm:pb-[54px]">
         {/* Background Aerial Nile Photo */}
         <Image
           src="/images/hero-nile.webp"
@@ -63,48 +63,55 @@ export default async function HeroSection() {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-85"
+          className="object-cover object-[center_65%] opacity-95"
         />
 
-        {/* Warm Charcoal & Gold Atmospheric Gradient Overlay */}
+        {/* Top & Bottom Vignette Only — Keeps Center Temple Crystal Clear */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/30 to-black/75"
+          className="absolute inset-0 bg-gradient-to-b from-black/75 via-transparent to-black/75"
         />
         <div
           aria-hidden="true"
-          className="grain pointer-events-none absolute inset-0 opacity-60"
+          className="grain pointer-events-none absolute inset-0 opacity-35"
         />
 
-        {/* Centered Editorial Hero Copy (NO Search Bar) */}
-        <div className="relative z-10 mx-auto my-auto flex w-full max-w-5xl flex-col items-center px-4 text-center sm:px-6">
-          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-gold-400/35 bg-ink-900/55 px-4 py-1.5 text-xs font-medium tracking-[0.14em] text-gold-300 uppercase backdrop-blur-md">
+        {/* Upper Sky Zone: Eyebrow + Single-Line Headline Above the Temple */}
+        <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center px-4 text-center sm:px-6">
+          <div className="inline-flex items-center gap-2 rounded-full border border-gold-400/35 bg-black/45 px-4 py-1 text-[11px] font-medium tracking-[0.14em] text-gold-300 uppercase backdrop-blur-md sm:text-xs">
             <Sparkles className="h-3.5 w-3.5 text-gold-400" />
             <span className="font-caps">{t("eyebrow")}</span>
           </div>
 
-          <h1 className="font-display max-w-4xl text-4xl font-semibold leading-[1.12] tracking-tight text-cream drop-shadow-[0_4px_24px_rgba(10,34,47,0.45)] sm:text-6xl lg:text-[4.25rem]">
+          <h1 className="font-display mt-1.5 max-w-5xl text-3xl font-semibold leading-[1.1] tracking-tight text-cream drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)] sm:text-4xl lg:text-[2.85rem]">
             {t("title")}
           </h1>
+        </div>
 
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-cream/90 sm:text-lg">
-            {t("subtitle")}
-          </p>
+        {/* Open Center Window Leaving Philae Temple & Nile Sailboats Unobstructed */}
+        <div className="min-h-[260px] flex-1 sm:min-h-[380px]" aria-hidden="true" />
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+        {/* Lower Water Zone: Unified Frosted-Glass & Gold CTA Dock */}
+        <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-4 text-center sm:px-6">
+          <div className="inline-flex flex-wrap items-center justify-center gap-1.5 rounded-full border border-gold-300/35 bg-black/45 p-1.5 shadow-[0_20px_50px_rgba(0,0,0,0.45)] backdrop-blur-md">
             <Link
               href="/packages"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-brand-500 px-7 py-3.5 text-sm font-semibold text-white shadow-[0_12px_30px_rgba(224,83,43,0.38)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-brand-600 sm:text-base"
+              className="group inline-flex items-center gap-2 rounded-full bg-cream px-6 py-2.5 text-sm font-semibold text-ink-900 shadow-xs transition-all duration-200 hover:bg-gold-300 sm:px-7 sm:py-3"
             >
               <span>{t("primaryCta")}</span>
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" />
+              <ArrowRight className="h-4 w-4 text-brand-600 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" />
             </Link>
+
+            <span
+              aria-hidden="true"
+              className="hidden h-5 w-px bg-gold-300/25 sm:block"
+            />
 
             <Link
               href="/cruises"
-              className="inline-flex items-center gap-2 rounded-full border border-cream/35 bg-cream/10 px-7 py-3.5 text-sm font-semibold text-cream backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-gold-300/70 hover:bg-cream/20 sm:text-base"
+              className="group inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-sm font-medium text-cream/95 transition-all duration-200 hover:bg-white/10 hover:text-gold-300 sm:px-7 sm:py-3"
             >
-              <Compass className="h-4 w-4 text-gold-300" />
+              <Sailboat className="h-4 w-4 text-gold-300 transition-transform duration-300 group-hover:-translate-y-0.5" />
               <span>{t("secondaryCta")}</span>
             </Link>
           </div>
@@ -113,12 +120,12 @@ export default async function HeroSection() {
         {/* Subtle Bottom Fade into Strip */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-ink-900/80 to-transparent"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/65 to-transparent"
         />
       </section>
 
       {/* Overlapping Editorial Sitemap Photo Strip (Inspired by reference) */}
-      <div className="relative z-20 mx-auto -mt-12 max-w-7xl px-4 sm:-mt-14 sm:px-6">
+      <div className="relative z-20 mx-auto -mt-10 max-w-7xl px-4 sm:-mt-10 sm:px-6">
         <div className="grid grid-cols-2 gap-2.5 rounded-2xl border border-line/80 bg-cream/95 p-2.5 shadow-[0_20px_50px_rgba(10,34,47,0.14)] backdrop-blur-md sm:grid-cols-3 lg:grid-cols-6">
           {stripItems.map((item) => (
             <Link
