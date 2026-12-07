@@ -516,6 +516,15 @@
           ]
         }
       }
+    },
+    "NotFound": {
+      "code": "404",
+      "eyebrow": "Off the Map",
+      "title": "This Route Has Drifted Beyond the Nile",
+      "subtitle": "The page you are looking for may have moved or no longer exists. Let us guide you back to our curated Egyptian journeys.",
+      "backHome": "Return Home",
+      "explorePackages": "Explore Egypt Packages",
+      "helpfulTitle": "Continue Exploring Fadimar Tours"
     }
   }
 }

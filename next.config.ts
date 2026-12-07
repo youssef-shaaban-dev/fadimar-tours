@@ -6,6 +6,7 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
+    globalNotFound: true,
   },
   cacheComponents: true,
   partialPrefetching: true,

@@ -516,6 +516,15 @@
           ]
         }
       }
+    },
+    "NotFound": {
+      "code": "404",
+      "eyebrow": "Hors des Sentiers",
+      "title": "Cet Itinéraire S'est Égaré Au-Delà du Nil",
+      "subtitle": "La page que vous recherchez a peut-être été déplacée ou n'existe plus. Laissez-nous vous ramener vers nos voyages sur mesure en Égypte.",
+      "backHome": "Retour à l'Accueil",
+      "explorePackages": "Explorer les Circuits",
+      "helpfulTitle": "Poursuivre Votre Découverte"
     }
   }
 }
