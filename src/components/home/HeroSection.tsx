@@ -55,7 +55,7 @@ export default async function HeroSection() {
   return (
     <div id="top" className="relative">
       {/* Full-bleed Atmospheric Hero */}
-      <section className="hero-pharaoh relative flex min-h-[640px] flex-col justify-between overflow-hidden pt-20 pb-16 sm:min-h-[750px] sm:pt-[76px] sm:pb-[54px]">
+      <section className="hero-pharaoh relative flex min-h-[600px] flex-col justify-between overflow-hidden pt-20 pb-14 sm:min-h-[610px] sm:pt-24 sm:pb-[58px]">
         {/* Background Aerial Nile Photo */}
         <Image
           src="/images/hero-nile.webp"
@@ -63,7 +63,7 @@ export default async function HeroSection() {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[center_65%] opacity-95"
+          className="object-cover object-[center_35%] opacity-95"
         />
 
         {/* Top & Bottom Vignette Only — Keeps Center Temple Crystal Clear */}
@@ -83,13 +83,13 @@ export default async function HeroSection() {
             <span className="font-caps">{t("eyebrow")}</span>
           </div>
 
-          <h1 className="font-display mt-2 max-w-5xl text-[1.7rem] font-semibold leading-[1.12] tracking-tight text-cream drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)] sm:mt-1.5 sm:text-4xl lg:text-[2.85rem]">
+          <h1 className="font-display mt-2 max-w-5xl text-[1.7rem] font-semibold leading-[1.12] tracking-tight text-cream drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)] sm:mt-1.5 sm:text-4xl lg:text-[2.75rem]">
             {t("title")}
           </h1>
         </div>
 
-        {/* Open Center Window Leaving Philae Temple & Nile Sailboats Unobstructed */}
-        <div className="min-h-[250px] flex-1 sm:min-h-[380px]" aria-hidden="true" />
+        {/* Open Center Window Leaving Philae Temple Unobstructed */}
+        <div className="min-h-[210px] flex-1 sm:min-h-[240px]" aria-hidden="true" />
 
         {/* Lower Water Zone: Sleek Stacked Pills on Mobile, Unified Glass Dock on Desktop */}
         <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-4 text-center sm:px-6">
@@ -125,13 +125,13 @@ export default async function HeroSection() {
       </section>
 
       {/* Overlapping Editorial Sitemap Photo Strip (Inspired by reference) */}
-      <div className="relative z-20 mx-auto -mt-10 max-w-7xl px-4 sm:-mt-10 sm:px-6">
-        <div className="grid grid-cols-2 gap-2.5 rounded-2xl border border-line/80 bg-cream/95 p-2.5 shadow-[0_20px_50px_rgba(10,34,47,0.14)] backdrop-blur-md sm:grid-cols-3 lg:grid-cols-6">
+      <div className="relative z-20 mx-auto -mt-11 max-w-7xl px-4 sm:-mt-11 sm:px-6">
+        <div className="grid grid-cols-2 gap-2.5 rounded-2xl border border-line/80 bg-cream/95 p-2 shadow-[0_20px_50px_rgba(10,34,47,0.14)] backdrop-blur-md sm:grid-cols-3 sm:p-2.5 lg:grid-cols-6">
           {stripItems.map((item) => (
             <Link
               key={item.key}
               href={item.href}
-              className="group relative flex h-24 items-end overflow-hidden rounded-xl bg-ink-900 sm:h-28"
+              className="group relative flex h-24 items-end overflow-hidden rounded-xl bg-ink-900 sm:h-24"
             >
               <Image
                 src={item.img}
